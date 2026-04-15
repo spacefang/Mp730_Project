@@ -1,0 +1,22 @@
+baudrate=115200
+ethaddr=00:00:00:00:00:00
+ipaddr=192.168.1.10
+netmask=255.255.255.0
+gatewayip=192.168.1.1
+serverip=192.168.1.1
+bootargs_1G=mem=1G mmz=ddr,0,0,100M
+bootargs_2G=mem=2G mmz=ddr,0,0,100M
+bootargs_3G=mem=3G mmz=ddr,0,0,100M
+bootargs_4G=mem=4G mmz=ddr,0,1G,100M dma_zone=3712M
+bootargs_6G=mem=6G mmz=ddr,0,1G,100M dma_zone=3712M
+bootargs_8G=mem=8G mmz=ddr,0,1G,100M dma_zone=3712M
+bootargs_12G=mem=12G mmz=ddr,0,1G,100M dma_zone=3712M
+bootargs=console=ttyAMA0,115200 root=/dev/mmcblk0p17 rw rootfstype=ext4 rootwait blkdevparts=mmcblk0:1M(fastboot),1M(bootargs),1M(bootargsbak),4M(sbl),4M(sblbak),1M(batt_nv),1M(ddrparam),10M(dtbo),1M(hrf),1M(sensorhub),1M(dmcu),4M(slaveboot),2M(atf),3M(hhee),10M(trustedcore),60M(boot),7000M(rootfs),2M(deviceinfo),40M(logo),10M(bootmusic),8M(panel),8M(baseparam),500M(log),16M(dfx),-(others) earlycon=pl011,0x870000 no_console_suspend ddr_wz=kerneltext
+slavebootargs=flash_partion=baseparam,deviceinfo,logo,panel,bootmusic reserve_mem=128M(slave_buffer),128M(layer_surface_0),64M(layer_surface_1),4868K(pq_vdp_zme_coef),164K(pq_hdr_coef),4K(VDP_BUFF_MATADATA),4K(VDP_BUFF_MATADATA),128M(loader_download)
+ethprime=gmac1
+bootdelay=1
+stdin=serial
+stdout=serial
+stderr=serial
+usb_pgood_delay=100
+slavepartition=slaveboot

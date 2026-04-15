@@ -1,0 +1,45 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python / shell temp
+__pycache__/
+*.pyc
+*.tmp
+*.temp
+
+# Large vendor / factory assets
+01_LinuxSDK/
+02_HaiSi文档/
+03_烧写固件/
+05_硬件原理图pdf/
+
+# Optional local notes
+06_测控一体机笔记/
+
+# POC generated outputs
+07_OpenHarmony_POC/output/*
+!07_OpenHarmony_POC/output/*.sha256
+!07_OpenHarmony_POC/output/bootargs/
+07_OpenHarmony_POC/output/bootargs/*
+!07_OpenHarmony_POC/output/bootargs/*.txt
+!07_OpenHarmony_POC/output/bootargs/*.sha256
+
+# Explicit large artifacts
+*.ext4
+*.img
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+*.7z
+*.iso
+
+# Donor workspace
+ohos_donor/

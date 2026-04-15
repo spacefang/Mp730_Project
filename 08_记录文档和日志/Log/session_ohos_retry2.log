@@ -1,0 +1,1073 @@
+﻿[2026-04-08 14:08:29.276]
+[2026-04-08 14:08:29.316]HSL start
+[2026-04-08 14:08:29.317]HSL Build Date:Feb 20 2021-10:42:14
+[2026-04-08 14:08:29.317]baseparam size is invalid: 0
+[2026-04-08 14:08:29.317]
+[2026-04-08 14:08:29.317]Board info: 0x00000053
+[2026-04-08 14:08:29.317]
+[2026-04-08 14:08:29.320]Multi param index: 0x0000000F
+[2026-04-08 14:08:29.320]
+[2026-04-08 14:08:29.320]Reg Version:  v2.0.5l
+[2026-04-08 14:08:29.320]Reg Time:     2024/12/12 10:33:55
+[2026-04-08 14:08:29.323]Reg Name:     wudangstickdmc_d_wudangstick_LPDDR4-3733-64bit_2Rank_8GB_32bitx3_6layers.reg
+[2026-04-08 14:08:29.324]
+[2026-04-08 14:08:29.324]tmp: 0
+[2026-04-08 14:08:29.324]pm_flag: 0
+[2026-04-08 14:08:29.324]core_hpm: 00000176
+[2026-04-08 14:08:29.324]CORE volt compensation is disabled
+[2026-04-08 14:08:29.324]
+[2026-04-08 14:08:29.362]CORE SVB done...
+[2026-04-08 14:08:29.362]cpu_hpm: 00000176
+[2026-04-08 14:08:29.362]apll rate: 1800000
+[2026-04-08 14:08:29.362]CPU volt compensation is disabled
+[2026-04-08 14:08:29.362]
+[2026-04-08 14:08:29.362]CPU SVB done...
+[2026-04-08 14:08:29.362]cpm ffs is close
+[2026-04-08 14:08:29.362]
+[2026-04-08 14:08:29.456]DDR HW training......done!
+[2026-04-08 14:08:29.456]
+[2026-04-08 14:08:29.456]DDR SW training...DDRS...done!
+[2026-04-08 14:08:29.591]
+[2026-04-08 14:08:29.591]Get DDR Size: 8GB
+[2026-04-08 14:08:29.591]4bit Secure Flag is Enabled.
+[2026-04-08 14:08:29.591]
+[2026-04-08 14:08:29.591]System initialization Success
+[2026-04-08 14:08:29.591]k boot
+[2026-04-08 14:08:29.591]baseparam size is invalid: 0
+[2026-04-08 14:08:29.621]Store code to hpp lp ram.
+[2026-04-08 14:08:29.652]Copy key area success.
+[2026-04-08 14:08:29.652]
+[2026-04-08 14:08:29.652]HSL Success
+[2026-04-08 14:08:29.652]
+[2026-04-08 14:08:29.652]HIL start
+[2026-04-08 14:08:29.652]
+[2026-04-08 14:08:29.652]FBL startup
+[2026-04-08 14:08:29.652]
+[2026-04-08 14:08:29.653]
+[2026-04-08 14:08:29.653]Relocate Boot
+[2026-04-08 14:08:29.653]
+[2026-04-08 14:08:29.653]Jump to C code
+[2026-04-08 14:08:29.653]
+[2026-04-08 14:08:29.653]
+[2026-04-08 14:08:29.662]miniboot 1.0.0 (root@shijili) (09:08:00 Aug 28 2025) 
+[2026-04-08 14:08:29.662]
+[2026-04-08 14:08:29.662]CPU:          wudangstick D
+[2026-04-08 14:08:29.662]
+[2026-04-08 14:08:29.671]Boot Media:   eMMC-PHY
+[2026-04-08 14:08:29.673]DDR Size:     1.50GB
+[2026-04-08 14:08:29.688]FBL Version:  0(Mask: 0xffffffff)
+[2026-04-08 14:08:29.688]
+[2026-04-08 14:08:29.688]Serial initialize finish
+[2026-04-08 14:08:29.688]
+[2026-04-08 14:08:29.688]The DDR Layout:
+[2026-04-08 14:08:29.690]Total DDR: 0x10000000 - 0x2c400000 [] 452MB
+[2026-04-08 14:08:29.706]stack: 0x10000000 - 0x1f800000 [CB] 248MB
+[2026-04-08 14:08:29.706]malloc: 0x1f800000 - 0x207ee000 [CB] 15.92MB
+[2026-04-08 14:08:29.706]malloc init,base:0x1f800000, size:15.92M
+[2026-04-08 14:08:29.706]global: 0x207ee000 - 0x20800000 [CB] 72KB
+[2026-04-08 14:08:29.706].text: 0x20800000 - 0x20857a80 [CB] 350.62KB
+[2026-04-08 14:08:29.708].data: 0x20857a80 - 0x2086ed80 [CB] 92.75KB
+[2026-04-08 14:08:29.721]pagetable: 0x20900000 - 0x20904000 [CB] 16KB
+[2026-04-08 14:08:29.721]DMA: 0x20a00000 - 0x20c00000 [] 2MB
+[2026-04-08 14:08:29.723]free: 0x20c00000 - 0x21c00000 [] 16MB
+[2026-04-08 14:08:29.751]resmem: 0x21c00000 - 0x2c400000 [] 168MB
+[2026-04-08 14:08:29.752]malloc init,base:0x21c00000, size:168M
+[2026-04-08 14:08:29.964]en_flash_type: 0x2
+[2026-04-08 14:08:29.995]image may be corrupt,using default value: total len:0x46a0cb31, head len:0x3000, remain_len:0x1fd000
+[2026-04-08 14:08:30.148]sbl image len: 0x46a0cb31, total len: 0x200000
+[2026-04-08 14:08:30.149]FBL done! Jumping sbl...
+[2026-04-08 14:08:30.149]
+[2026-04-08 14:08:30.149]
+[2026-04-08 14:08:30.149]System startup
+[2026-04-08 14:08:30.149]
+[2026-04-08 14:08:30.149]
+[2026-04-08 14:08:30.149]Relocate Boot
+[2026-04-08 14:08:30.153]
+[2026-04-08 14:08:30.175]Jump to C code
+[2026-04-08 14:08:30.175]
+[2026-04-08 14:08:30.175]
+[2026-04-08 14:08:30.175]U-Boot 2022.07 (Aug 28 2025 - 11:34:52 +0800)
+[2026-04-08 14:08:30.175]
+[2026-04-08 14:08:30.175]Model: wudangstick
+[2026-04-08 14:08:30.175]DRAM:  TLB ADDR:0x10004000
+[2026-04-08 14:08:30.176]1.8 GiB
+[2026-04-08 14:08:30.192]Boot Type:     Second Boot(SBL)
+[2026-04-08 14:08:30.192]CPU:           wudangstick D (TEE)
+[2026-04-08 14:08:30.192]CPU Freq:      1800 MHz
+[2026-04-08 14:08:30.194]Boot Media:    eMMC-PHY
+[2026-04-08 14:08:30.208]DDR Size:      8 GiB (Boot:  1.8 GiB)
+[2026-04-08 14:08:30.208]
+[2026-04-08 14:08:30.208]
+[2026-04-08 14:08:30.208][INFO][record_exce_type]:set reboot_reason is 0x0
+[2026-04-08 14:08:30.208][INFO]last bootup_keypoint is [1]
+[2026-04-08 14:08:30.208]Core:  13 devices, 8 uclasses, devicetree: embed
+[2026-04-08 14:08:30.208]MMC:   emmc@0x01710000: 0
+[2026-04-08 14:08:30.208]
+[2026-04-08 14:08:30.208]EMMC/MMC/SD controller initialization.
+[2026-04-08 14:08:30.211]current set clock: 0 mode 0
+[2026-04-08 14:08:30.233]current set clock: 0 mode 0
+[2026-04-08 14:08:30.235]current set clock: 400000 mode 0
+[2026-04-08 14:08:30.252]current set clock: 25000000 mode 0
+[2026-04-08 14:08:30.252]current set clock: 25000000 mode 0
+[2026-04-08 14:08:30.253]current set clock: 52000000 mode 3
+[2026-04-08 14:08:30.265]current set clock: 196000000 mode 12
+[2026-04-08 14:08:30.266]MMC/SD Card:
+[2026-04-08 14:08:30.266]    MID:         0x15
+[2026-04-08 14:08:30.266]    Read Block:  512 Bytes
+[2026-04-08 14:08:30.267]    Write Block: 512 Bytes
+[2026-04-08 14:08:30.281]    Chip Size:   31272730624 Bytes (High Capacity)
+[2026-04-08 14:08:30.281]    Name:        "BGUF4"
+[2026-04-08 14:08:30.281]    Chip Type:   MMC
+[2026-04-08 14:08:30.283]    Version:     5.1
+[2026-04-08 14:08:30.297]    Speed:       196000000Hz
+[2026-04-08 14:08:30.297]    Bus Width:   8bit
+[2026-04-08 14:08:30.298]    Mode:        HS400ES
+[2026-04-08 14:08:30.313]Loading Environment from MMC... env_buf [32 bytes] too small for value of "bootargs"
+[2026-04-08 14:08:30.313]OK
+[2026-04-08 14:08:30.313]recoverybootargs is not exist
+[2026-04-08 14:08:30.314]boot_media = 5
+[2026-04-08 14:08:30.314][check_partition_backupmode_support]: 1954, backupmode no support
+[2026-04-08 14:08:30.314][check_partition_backupmode_support]: 1954, backupmode no support
+[2026-04-08 14:08:30.315]Find dtb head.
+[2026-04-08 14:08:30.340]MMC read dtbo : block 26624, cnt 1692 : OK
+[2026-04-08 14:08:30.340]load dtbo
+[2026-04-08 14:08:30.342]Get dtbo with board id(0x2053)
+[2026-04-08 14:08:30.445]Net:   gmac0
+[2026-04-08 14:08:30.445]Warning: gmac0 (eth0) using random MAC address - d6:37:a9:6e:d0:45
+[2026-04-08 14:08:30.448], gmac1 [PRIME]
+[2026-04-08 14:08:30.475]Warning: gmac1 (eth1) using random MAC address - b2:c5:fe:b1:82:83
+[2026-04-08 14:08:30.475]
+[2026-04-08 14:08:30.476]Kdump:
+[2026-04-08 14:08:30.477]No Kdump
+[2026-04-08 14:08:30.509]BBOX:
+[2026-04-08 14:08:30.509][INFO][reboot_reason=AP_S_COLDBOOT][exception_subtype=no]
+[2026-04-08 14:08:30.510][INFO][record_exce_type]:set reboot_reason is 0xff
+[2026-04-08 14:08:30.534]set LOG level [SOC_LOG_LEVEL_NOTICE]
+[2026-04-08 14:08:30.535]press the ir!!!
+[2026-04-08 14:08:30.744]get key = 0x63656e00656b696c, status = 541536562, ret = -1
+[2026-04-08 14:08:30.747]ir failure. status = 541536562, ret= -1
+[2026-04-08 14:08:30.762]keypad value keycode = 0x8c
+[2026-04-08 14:08:30.764]get upgrade type: 0 from buttom, 0 from reg!
+[2026-04-08 14:08:30.795][PDM] check_and_init_partion success!
+[2026-04-08 14:08:30.796]pdm_block_loader_tabed[4099]common: part=slavelogo size=41943040 msg='invalid header'
+[2026-04-08 14:08:30.805]Attempt to write outside the flash handle area, flash handle size: 0x00800000, offset: 0x100000000, length: 0x00000200
+[2026-04-08 14:08:30.813]failed to flash_logic_read.ext_adpt_pre_last_blk failed.pdm_block_loader_tcon[4072]common: bootloader.pdm: msg='ext_flash_read err!'
+[2026-04-08 14:08:30.822]pdm_load_partion_to_reserve_mem[4201]common: result=-1 part=panel size=8388608 msg='load error'
+[2026-04-08 14:08:30.832]pdm_get_slave_boot_partion_info[4235]common: call pdm_load_partion_to_reserve_mem fail! 
+[2026-04-08 14:08:30.846]pdm_prepare_slave_boot_partion[4289]common: too many PDM_SLAVE_BOOT_PARTION_MAX! 
+[2026-04-08 14:08:30.847]pdm_prepare_slave_boot_partion failed !
+[2026-04-08 14:08:30.847]ext_drv_pdm_prepare_slave_boot_env err
+[2026-04-08 14:08:30.848]load_slave_boot fail 
+[2026-04-08 14:08:30.868]Copy HRF image to 0x22100000 ...
+[2026-04-08 14:08:30.870]Start HRF ...
+[2026-04-08 14:08:30.896]Cannot find partition: misc
+[2026-04-08 14:08:30.896]Cannot find partition: misc
+[2026-04-08 14:08:30.896]Cannot find partition: misc
+[2026-04-08 14:08:30.898]Flash_Open partion misc error
+[2026-04-08 14:08:30.911]Load license...
+[2026-04-08 14:08:30.911]master_loader_upgrade
+[2026-04-08 14:08:30.911]get jtag key slot is 16!success.
+[2026-04-08 14:08:30.911]get trust zone stat is 1!success.
+[2026-04-08 14:08:30.913]run main boot app done.
+[2026-04-08 14:08:30.928]Reserve Memory
+[2026-04-08 14:08:30.928]        Start Addr:                      0x7FFFE000
+[2026-04-08 14:08:30.928]        Bound Addr:                      0x18000000
+[2026-04-08 14:08:30.928]        Free  Addr:                      0x7F9F5000
+[2026-04-08 14:08:30.930]        Alloc Block:  Addr                 Size
+[2026-04-08 14:08:30.944]                                  0x7FFF9000   0x4000
+[2026-04-08 14:08:30.944]                                  0x7FDF8000   0x200000
+[2026-04-08 14:08:30.944]                                  0x7FDF6000   0x1000
+[2026-04-08 14:08:30.944]                                  0x7F9F5000   0x400000
+[2026-04-08 14:08:30.946]
+[2026-04-08 14:08:30.956]Autobooting in 1 seconds, Press Ctrl+C to stop autoboot
+[2026-04-08 14:08:31.939]boot_media = 5
+[2026-04-08 14:08:31.939]Start auto loading.
+[2026-04-08 14:08:31.941][check_partition_backupmode_support]: 1954, backupmode no support
+[2026-04-08 14:08:31.961][check_partition_backupmode_support]: 1954, backupmode no support
+[2026-04-08 14:08:31.963]Find no head.
+[2026-04-08 14:08:31.988]MMC read trustedcore : block 71680, cnt 20480 : OK
+[2026-04-08 14:08:31.988]load trustedcore
+[2026-04-08 14:08:31.990]is not long short ddr.
+[2026-04-08 14:08:32.022][check_partition_backupmode_support]: 1954, backupmode no support
+[2026-04-08 14:08:32.023][check_partition_backupmode_support]: 1954, backupmode no support
+[2026-04-08 14:08:32.024]Find no head.
+[2026-04-08 14:08:32.237]MMC read boot : block 92160, cnt 122880 : OK
+[2026-04-08 14:08:32.237]Finish auto loading.
+[2026-04-08 14:08:32.240]## Flattened Device Tree blob at 2e899580
+[2026-04-08 14:08:32.257]   Booting using the fdt blob at 0x2e899580
+[2026-04-08 14:08:32.258]INFO:set pdmparam version=1.0.0.3 baseparam=0x7fff9000,0x3c00,nosnapshot slavedeviceinfo=0x7fdf8000,0x200000 slavelogo=0x7fdf6000,0x200 slavepanel=0x7f9f5000,0x400000 .
+[2026-04-08 14:08:32.259]WARNING: could not set pdmparam FDT_ERR_BADOFFSET.
+[2026-04-08 14:08:32.279]set EMMC okay
+[2026-04-08 14:08:32.279]
+[2026-04-08 14:08:32.279]Starting kernel ...
+[2026-04-08 14:08:32.280]
+[2026-04-08 14:08:32.357]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.357]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.359]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.374]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.374]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.376]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.395]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.395]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.395]current set clock: 196000000 mode 0
+[2026-04-08 14:08:32.395]unable to select a mode : -110
+[2026-04-08 14:08:32.396]device_remove: Device 'emmc@0x01710000.blk' failed to remove, but children are gone
+[2026-04-08 14:08:32.397]current set clock: 25000000 mode 0
+[2026-04-08 14:08:32.421]current set clock: 25000000 mode 0
+[2026-04-08 14:08:32.422]current set clock: 52000000 mode 3
+[2026-04-08 14:08:32.551]Start Cold Reseting
+[2026-04-08 14:08:32.559][    3.298607][cpu0]NOTICE:  BL31: lts-v2.8.6(release):1eca17f69
+[2026-04-08 14:08:32.576][    3.302874][cpu0]NOTICE:  BL31: Built : 10:42:14, Feb 20 2021
+[2026-04-08 14:08:32.724][    3.456927][cpu0]NOTICE:  BL31: BL32 initialization cost time 148287 us.
+[2026-04-08 14:08:32.735][    0.000000] Booting Linux on physical CPU 0x0000000000 [0x411fd090]
+[2026-04-08 14:08:32.743][    0.000000] Linux version 5.10.43_wudangstick+ (root@shijili) (aarch64-v100-linux-gcc (glibc-2.34 linux-5.10 V12CS70.010.010  2024-08-07 12:00:00) 10.3.0, GNU ld (GNU Binutils) 2.41) #1 SMP Thu Aug 28 09:09:32 CST 2025
+[2026-04-08 14:08:32.767][    0.000000] Machine model: wudangstick
+[2026-04-08 14:08:32.769][    0.000000] earlycon: pl11 at MMIO 0x0000000000870000 (options '')
+[2026-04-08 14:08:32.784][    0.000000] printk: bootconsole [pl11] enabled
+[2026-04-08 14:08:32.785][    0.000000] Memory limited to 8192MB
+[2026-04-08 14:08:32.786][    0.000000] efi: UEFI not found.
+[2026-04-08 14:08:32.803][    0.000000] OF: fdt: Reserved memory: failed to reserve memory for node 'dmsg_log': base 0x000000003f100000, size 0 MiB
+[2026-04-08 14:08:32.805][    0.000000] OF: fdt: Reserved memory: failed to reserve memory for node 'extend_log': base 0x000000003f180000, size 1 MiB
+[2026-04-08 14:08:32.813][    0.000000] OF: fdt: Reserved memory: failed to reserve memory for node 'bl31_log': base 0x000000003f280000, size 0 MiB
+[2026-04-08 14:08:32.825][    0.000000] OF: fdt: Reserved memory: failed to reserve memory for node 'fastboot_log': base 0x000000003f300000, size 0 MiB
+[2026-04-08 14:08:32.834][    0.000000] OF: fdt: Reserved memory: failed to reserve memory for node 'mntndump': base 0x000000003f320000, size 0 MiB
+[2026-04-08 14:08:32.842][    0.000000] OF: fdt: Reserved memory: failed to reserve memory for node 'pmumem': base 0x000000003f321000, size 0 MiB
+[2026-04-08 14:08:32.851][    0.000000] OF: reserved mem: OVERLAP DETECTED!
+[2026-04-08 14:08:32.869][    0.000000] ramoops (0x000000003f000000--0x000000003f100000) overlaps with platform_maintain_reserve_mem@3f000000 (0x000000003f000000--0x000000003f322000)
+[2026-04-08 14:08:32.871][    0.000000] OF: reserved mem: OVERLAP DETECTED!
+[2026-04-08 14:08:32.895][    0.000000] platform_maintain_reserve_mem@3f000000 (0x000000003f000000--0x000000003f322000) overlaps with dmsg_log (0x000000003f100000--0x000000003f180000)
+[2026-04-08 14:08:32.982][    0.000000] Memory limit 0x10000000 - 0x210000000
+[2026-04-08 14:08:32.982][    0.000000] is long (leg:0x0)
+[2026-04-08 14:08:32.984][    0.000000] Zone ranges:
+[2026-04-08 14:08:32.997][    0.000000]   DMA      [mem 0x0000000010000000-0x00000000e7ffffff]
+[2026-04-08 14:08:33.003][    0.000000]   DMA32    empty
+[2026-04-08 14:08:33.017][    0.000000]   Normal   [mem 0x00000000e8000000-0x000000020fffffff]
+[2026-04-08 14:08:33.017][    0.000000] Movable zone start for each node
+[2026-04-08 14:08:33.017][    0.000000] Early memory node ranges
+[2026-04-08 14:08:33.019][    0.000000]   node   0: [mem 0x0000000010000000-0x000000002be0ffff]
+[2026-04-08 14:08:33.033][    0.000000]   node   0: [mem 0x000000002be10000-0x000000002be4ffff]
+[2026-04-08 14:08:33.034][    0.000000]   node   0: [mem 0x000000002be50000-0x000000003f321fff]
+[2026-04-08 14:08:33.048][    0.000000]   node   0: [mem 0x000000003f322000-0x000000003f7fffff]
+[2026-04-08 14:08:33.050][    0.000000]   node   0: [mem 0x000000003f800000-0x000000020fffffff]
+[2026-04-08 14:08:33.063][    0.000000] Initmem setup node 0 [mem 0x0000000010000000-0x000000020fffffff]
+[2026-04-08 14:08:33.078][    0.000000] cma: Reserved 384 MiB at 0x00000000d0000000
+[2026-04-08 14:08:33.079][    0.000000] cma: Reserved 100 MiB at 0x0000000040000000
+[2026-04-08 14:08:33.094][    0.000000] psci: probing for conduit method from DT.
+[2026-04-08 14:08:33.096][    0.000000] psci: PSCIv1.1 detected in firmware.
+[2026-04-08 14:08:33.113][    0.000000] psci: Using standard PSCI v0.2 function IDs
+[2026-04-08 14:08:33.114][    0.000000] psci: Trusted OS migration not required
+[2026-04-08 14:08:33.128][    0.000000] psci: SMC Calling Convention v1.2
+[2026-04-08 14:08:33.128][    0.000000] WARNING: x1-x3 nonzero in violation of boot protocol:
+[2026-04-08 14:08:33.128][    0.000000]  x1: 0000000010200000
+[2026-04-08 14:08:33.128][    0.000000]  x2: 0000000001590000
+[2026-04-08 14:08:33.130][    0.000000]  x3: 0000000010000100
+[2026-04-08 14:08:33.143][    0.000000] This indicates a broken bootloader or old kernel
+[2026-04-08 14:08:33.144][    0.000000] percpu: Embedded 30 pages/cpu s85528 r8192 d29160 u122880
+[2026-04-08 14:08:33.145][    0.000000] Detected VIPT I-cache on CPU0
+[2026-04-08 14:08:33.155][    0.000000] CPU features: detected: GIC system register CPU interface
+[2026-04-08 14:08:33.168][    0.000000] CPU features: detected: ARM erratum 858921
+[2026-04-08 14:08:33.170][    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[2026-04-08 14:08:33.184][    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[2026-04-08 14:08:33.186][    0.000000] CPU features: detected: Spectre-BHB
+[2026-04-08 14:08:33.194][    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 2064384
+[2026-04-08 14:08:33.201][    0.000000] Kernel command line: console=ttyAMA0,115200 init=/init root=/dev/mmcblk0p17 rw rootfstype=ext4 rootwait blkdevparts=mmcblk0:1M(fastboot),1M(bootargs),1M(bootargsbak),4M(sbl),4M(sblbak),1M(batt_nv),1M(ddrparam),10M(dtbo),1M(hrf),1M(sensorhub),1M(dmcu),4M(slaveboot),2M(atf),3M(hhee),10M(trustedcore),60M(boot),7000M(rootfs),2M(deviceinfo),40M(logo),10M(bootmusic),8M(panel),8M(baseparam),500M(log),16M(dfx),-(others) earlycon=pl011,0x870000 no_console_suspend ddr_wz=kerneltext mntnctl=010010111100101010111111101001100000011000001 last_bootup_keypoint=1 reboot_reason=AP_S_COLDBOOT exception_subtype=no mem=8G mmz=ddr,0,1G,100M dma_zone=3712M
+[2026-04-08 14:08:33.257][    0.000000] Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[2026-04-08 14:08:33.259][    0.000000] Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+[2026-04-08 14:08:33.277][    0.000000] mem auto-init: stack:off, heap alloc:on, heap free:off
+[2026-04-08 14:08:33.307][    0.000000] software IO TLB: mapped [mem 0x00000000cc000000-0x00000000d0000000] (64MB)
+[2026-04-08 14:08:33.348][    0.000000] Memory: 7439512K/8388608K available (12416K kernel code, 2086K rwdata, 3104K rodata, 3648K init, 676K bss, 453480K reserved, 495616K cma-reserved)
+[2026-04-08 14:08:33.352][    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[2026-04-08 14:08:33.368][    0.000000] ftrace: allocating 39031 entries in 153 pages
+[2026-04-08 14:08:33.390][    0.000000] ftrace: allocated 153 pages with 4 groups
+[2026-04-08 14:08:33.391][    0.000000] rcu: Hierarchical RCU implementation.
+[2026-04-08 14:08:33.405][    0.000000] rcu:     RCU event tracing is enabled.
+[2026-04-08 14:08:33.407][    0.000000] rcu:     RCU restricting CPUs from NR_CPUS=64 to nr_cpu_ids=8.
+[2026-04-08 14:08:33.422][    0.000000]  Rude variant of Tasks RCU enabled.
+[2026-04-08 14:08:33.423][    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[2026-04-08 14:08:33.432][    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=8
+[2026-04-08 14:08:33.448][    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[2026-04-08 14:08:33.449][    0.000000] GICv3: 320 SPIs implemented
+[2026-04-08 14:08:33.450][    0.000000] GICv3: 0 Extended SPIs implemented
+[2026-04-08 14:08:33.463][    0.000000] GICv3: Distributor has no Range Selector support
+[2026-04-08 14:08:33.465][    0.000000] GICv3: 16 PPIs implemented
+[2026-04-08 14:08:33.477][    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000001a40000
+[2026-04-08 14:08:33.478][    0.000000] random: get_random_bytes called from start_kernel+0x3b8/0x604 with crng_init=0
+[2026-04-08 14:08:33.478][    0.000000] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.480][    0.000000] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.495][    0.000000] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.512][    0.000000] arch_timer: Enabling local workaround for ARM erratum 858921
+[2026-04-08 14:08:33.514][    0.000000] arch_timer: CPU0: Trapping CNTVCT access
+[2026-04-08 14:08:33.524][    0.000000] arch_timer: cp15 timer(s) running at 24.00MHz (phys).
+[2026-04-08 14:08:33.539][    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[2026-04-08 14:08:33.541][    0.000003] sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[2026-04-08 14:08:33.551][    0.008775] Console: colour dummy device 80x25
+[2026-04-08 14:08:33.565][    0.013436] Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=24000)
+[2026-04-08 14:08:33.568][    0.024155] pid_max: default: 32768 minimum: 301
+[2026-04-08 14:08:33.588][    0.029072] Mount-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[2026-04-08 14:08:33.589][    0.037001] Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[2026-04-08 14:08:33.604][    0.045956] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.605][    0.051744] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.605][    0.057526] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.608][    0.063306] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.622][    0.069104] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.622][    0.074906] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.622][    0.080723] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.625][    0.086546] Warn: func = get_freq_table_max_val, line = 36
+[2026-04-08 14:08:33.638][    0.092489] rcu: Hierarchical SRCU implementation.
+[2026-04-08 14:08:33.638][    0.098170] EFI services will not be available.
+[2026-04-08 14:08:33.639][    0.102937] CPU: Unknown CPU
+[2026-04-08 14:08:33.659][    0.105941] Register uart syscore ops
+[2026-04-08 14:08:33.660][    0.109926] smp: Bringing up secondary CPUs ...
+[2026-04-08 14:08:36.068][    0.115079] Detected VIPT I-cache on CPU1
+[2026-04-08 14:08:36.071][    0.115105] GICv3: CPU1: found redistributor 1 region 0:0x0000000001a60000
+[2026-04-08 14:08:36.082][    0.115115] arch_timer: Enabling local workaround for ARM erratum 858921
+[2026-04-08 14:08:36.097][    0.115130] arch_timer: CPU1: Trapping CNTVCT access
+[2026-04-08 14:08:36.097][    0.115140] CPU1: Booted secondary processor 0x0000000001 [0x411fd090]
+[2026-04-08 14:08:36.099][    0.115538] Detected VIPT I-cache on CPU2
+[2026-04-08 14:08:36.107][    0.115550] GICv3: CPU2: found redistributor 2 region 0:0x0000000001a80000
+[2026-04-08 14:08:36.120][    0.115554] arch_timer: Enabling local workaround for ARM erratum 858921
+[2026-04-08 14:08:36.121][    0.115558] arch_timer: CPU2: Trapping CNTVCT access
+[2026-04-08 14:08:36.135][    0.115564] CPU2: Booted secondary processor 0x0000000002 [0x411fd090]
+[2026-04-08 14:08:36.137][    0.115967] Detected VIPT I-cache on CPU4
+[2026-04-08 14:08:36.151][    0.115981] GICv3: CPU4: found redistributor 100 region 0:0x0000000001ac0000
+[2026-04-08 14:08:36.151][    0.115987] arch_timer: Enabling local workaround for ARM erratum 858921
+[2026-04-08 14:08:36.151][    0.115995] arch_timer: CPU4: Trapping CNTVCT access
+[2026-04-08 14:08:36.153][    0.116003] CPU4: Booted secondary processor 0x0000000100 [0x411fd090]
+[2026-04-08 14:08:36.168][    0.116361] Detected VIPT I-cache on CPU5
+[2026-04-08 14:08:36.170][    0.116370] GICv3: CPU5: found redistributor 101 region 0:0x0000000001ae0000
+[2026-04-08 14:08:36.185][    0.116375] arch_timer: Enabling local workaround for ARM erratum 858921
+[2026-04-08 14:08:36.185][    0.116379] arch_timer: CPU5: Trapping CNTVCT access
+[2026-04-08 14:08:36.185][    0.116385] CPU5: Booted secondary processor 0x0000000101 [0x411fd090]
+[2026-04-08 14:08:36.186][    0.116730] Detected VIPT I-cache on CPU6
+[2026-04-08 14:08:36.197][    0.116739] GICv3: CPU6: found redistributor 102 region 0:0x0000000001b00000
+[2026-04-08 14:08:36.211][    0.116744] arch_timer: Enabling local workaround for ARM erratum 858921
+[2026-04-08 14:08:36.213][    0.116748] arch_timer: CPU6: Trapping CNTVCT access
+[2026-04-08 14:08:36.227][    0.116754] CPU6: Booted secondary processor 0x0000000102 [0x411fd090]
+[2026-04-08 14:08:36.228][    0.117099] Detected VIPT I-cache on CPU7
+[2026-04-08 14:08:36.240][    0.117109] GICv3: CPU7: found redistributor 103 region 0:0x0000000001b20000
+[2026-04-08 14:08:36.241][    0.117113] arch_timer: Enabling local workaround for ARM erratum 858921
+[2026-04-08 14:08:36.254][    0.117118] arch_timer: CPU7: Trapping CNTVCT access
+[2026-04-08 14:08:36.254][    0.117123] CPU7: Booted secondary processor 0x0000000103 [0x411fd090]
+[2026-04-08 14:08:36.254][    2.531999] already wait 2010 ms for that slave cpu online!
+[2026-04-08 14:08:36.256][    2.720525] smp: Brought up 1 node, 7 CPUs
+[2026-04-08 14:08:36.268][    2.724789] SMP: Total of 7 processors activated.
+[2026-04-08 14:08:36.269][    2.729696] CPU features: detected: 32-bit EL0 Support
+[2026-04-08 14:08:36.272][    2.735057] CPU features: detected: CRC32 instructions
+[2026-04-08 14:08:36.287][    2.740456] CPU: All CPU(s) started at EL1
+[2026-04-08 14:08:36.287][    2.744749] alternatives: patching kernel code
+[2026-04-08 14:08:36.288][    2.750272] devtmpfs: initialized
+[2026-04-08 14:08:36.297][    2.763556] KASLR enabled
+[2026-04-08 14:08:36.316][    2.766391] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[2026-04-08 14:08:36.317][    2.776600] futex hash table entries: 2048 (order: 5, 131072 bytes, linear)
+[2026-04-08 14:08:36.330][    2.789496] DMI not present or invalid.
+[2026-04-08 14:08:36.332][    2.793670] NET: Registered protocol family 16
+[2026-04-08 14:08:36.346][    2.800363] DMA: preallocated 1024 KiB GFP_KERNEL pool for atomic allocations
+[2026-04-08 14:08:36.347][    2.808283] DMA: preallocated 1024 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[2026-04-08 14:08:36.355][    2.817235] DMA: preallocated 1024 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[2026-04-08 14:08:36.368][    2.825970] thermal_sys: Registered thermal governor 'user_space'
+[2026-04-08 14:08:36.368][    2.826244] cpuidle: using governor ladder
+[2026-04-08 14:08:36.369][    2.836896] cpuidle: using governor menu
+[2026-04-08 14:08:36.382][    2.841063] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[2026-04-08 14:08:36.383][    2.848241] ASID allocator initialised with 32768 entries
+[2026-04-08 14:08:36.397][    2.853950] Serial: AMBA PL011 UART driver
+[2026-04-08 14:08:36.398][    2.858949] printk: console [ramoops-1] enabled
+[2026-04-08 14:08:36.414][    2.863680] pstore: Registered ramoops as persistent store backend
+[2026-04-08 14:08:36.415][    2.870129] ramoops: using 0x100000@0x3f000000, ecc: 0
+[2026-04-08 14:08:36.428][    2.880749] pl061_gpio aa0000.gpio0: PL061 GPIO chip registered
+[2026-04-08 14:08:36.430][    2.887158] pl061_gpio aa1000.gpio1: PL061 GPIO chip registered
+[2026-04-08 14:08:36.443][    2.893529] pl061_gpio aa2000.gpio2: PL061 GPIO chip registered
+[2026-04-08 14:08:36.445][    2.899879] pl061_gpio aa3000.gpio3: PL061 GPIO chip registered
+[2026-04-08 14:08:36.457][    2.906224] pl061_gpio aa4000.gpio4: PL061 GPIO chip registered
+[2026-04-08 14:08:36.457][    2.912576] pl061_gpio aa5000.gpio5: PL061 GPIO chip registered
+[2026-04-08 14:08:36.457][    2.918930] pl061_gpio aa6000.gpio6: PL061 GPIO chip registered
+[2026-04-08 14:08:36.459][    2.925289] pl061_gpio aa7000.gpio7: PL061 GPIO chip registered
+[2026-04-08 14:08:36.471][    2.931638] pl061_gpio aa8000.gpio8: PL061 GPIO chip registered
+[2026-04-08 14:08:36.473][    2.937989] pl061_gpio aa9000.gpio9: PL061 GPIO chip registered
+[2026-04-08 14:08:36.485][    2.944340] pl061_gpio aaa000.gpio10: PL061 GPIO chip registered
+[2026-04-08 14:08:36.497][    2.950789] pl061_gpio aab000.gpio11: PL061 GPIO chip registered
+[2026-04-08 14:08:36.498][    2.957237] pl061_gpio aac000.gpio12: PL061 GPIO chip registered
+[2026-04-08 14:08:36.512][    2.963669] pl061_gpio aad000.gpio13: PL061 GPIO chip registered
+[2026-04-08 14:08:36.513][    2.970100] pl061_gpio aae000.gpio14: PL061 GPIO chip registered
+[2026-04-08 14:08:36.527][    2.976546] pl061_gpio aaf000.gpio15: PL061 GPIO chip registered
+[2026-04-08 14:08:36.529][    2.982986] pl061_gpio ab0000.gpio16: PL061 GPIO chip registered
+[2026-04-08 14:08:36.539][    2.989408] pl061_gpio ab1000.gpio17: PL061 GPIO chip registered
+[2026-04-08 14:08:36.540][    2.995842] pl061_gpio ab2000.gpio18: PL061 GPIO chip registered
+[2026-04-08 14:08:36.540][    3.002274] pl061_gpio ab3000.gpio19: PL061 GPIO chip registered
+[2026-04-08 14:08:36.546][    3.008712] pl061_gpio ab4000.gpio20: PL061 GPIO chip registered
+[2026-04-08 14:08:36.560][    3.015159] pl061_gpio ab5000.gpio21: PL061 GPIO chip registered
+[2026-04-08 14:08:36.561][    3.021598] pl061_gpio ab6000.gpio22: PL061 GPIO chip registered
+[2026-04-08 14:08:36.567][    3.028084] pl061_gpio ab7000.gpio23: PL061 GPIO chip registered
+[2026-04-08 14:08:36.581][    3.034536] pl061_gpio ab8000.gpio24: PL061 GPIO chip registered
+[2026-04-08 14:08:36.582][    3.040993] pl061_gpio 860000.gpio25: PL061 GPIO chip registered
+[2026-04-08 14:08:36.596][    3.047448] pl061_gpio 861000.gpio26: PL061 GPIO chip registered
+[2026-04-08 14:08:36.597][    3.053909] pl061_gpio 862000.gpio27: PL061 GPIO chip registered
+[2026-04-08 14:08:36.614][    3.060365] pl061_gpio 863000.gpio28: PL061 GPIO chip registered
+[2026-04-08 14:08:36.614][    3.066838] pl061_gpio 864000.gpio29: PL061 GPIO chip registered
+[2026-04-08 14:08:36.615][    3.073295] pl061_gpio 865000.gpio30: PL061 GPIO chip registered
+[2026-04-08 14:08:36.628][    3.080861] 870000.uart: ttyAMA0 at MMIO 0x870000 (irq = 61, base_baud = 0) is a PL011 rev2
+[2026-04-08 14:08:36.628][    3.089610] printk: console [ttyAMA0] enabled
+[2026-04-08 14:08:36.629][    3.089610] printk: console [ttyAMA0] enabled
+[2026-04-08 14:08:36.643][    3.098512] printk: bootconsole [pl11] disabled
+[2026-04-08 14:08:36.644][    3.098512] printk: bootconsole [pl11] disabled
+[2026-04-08 14:08:36.652][    3.107962] a32000.uart: ttyAMA2 at MMIO 0xa32000 (irq = 62, base_baud = 0) is a PL011 rev2
+[2026-04-08 14:08:36.664][    3.116478] a33000.uart: ttyAMA3 at MMIO 0xa33000 (irq = 63, base_baud = 0) is a PL011 rev2
+[2026-04-08 14:08:36.665][    3.124984] 874000.uart: ttyAMA4 at MMIO 0x874000 (irq = 64, base_baud = 0) is a PL011 rev2
+[2026-04-08 14:08:36.672][    3.133512] a35000.uart: ttyAMA5 at MMIO 0xa35000 (irq = 65, base_baud = 0) is a PL011 rev2
+[2026-04-08 14:08:36.683][    3.142705] ddr_watchzone: lock kernel .text, PA [VA]:  0x010200000 - 0x010e30000 [ 0x(____ptrval____) - 0x(____ptrval____) ]
+[2026-04-08 14:08:36.702][    3.154010] ddr_watchzone: lock kernel .rodata, PA [VA]: 0x010e30000 - 0x011140000 [ 0x(____ptrval____) - 0x(____ptrval____) ]
+[2026-04-08 14:08:36.717][    3.179641] iommu: Default domain type: Translated 
+[2026-04-08 14:08:36.717][    3.184602] vgaarb: loaded
+[2026-04-08 14:08:36.718][    3.187459] SCSI subsystem initialized
+[2026-04-08 14:08:36.728][    3.191477] ssp-pl022 a78000.spi: ARM PL022 driver, device ID: 0x00041022
+[2026-04-08 14:08:36.740][    3.198352] ssp-pl022 a78000.spi: mapped registers from 0x0000000000a78000 to (____ptrval____)
+[2026-04-08 14:08:36.741][    3.207025] ssp-pl022 a78000.spi: Failed to work in dma mode, work without dma!
+[2026-04-08 14:08:36.753][    3.214450] spi_master spi0: will run message pump with realtime priority
+[2026-04-08 14:08:36.756][    3.221325] ssp-pl022 a79000.spi: ARM PL022 driver, device ID: 0x00041022
+[2026-04-08 14:08:36.763][    3.228136] ssp-pl022 a79000.spi: mapped registers from 0x0000000000a79000 to (____ptrval____)
+[2026-04-08 14:08:36.773][    3.236812] ssp-pl022 a79000.spi: Failed to work in dma mode, work without dma!
+[2026-04-08 14:08:36.785][    3.244254] spi_master spi1: will run message pump with realtime priority
+[2026-04-08 14:08:36.788][    3.251127] ssp-pl022 a7a000.spi: ARM PL022 driver, device ID: 0x00041022
+[2026-04-08 14:08:36.797][    3.257927] ssp-pl022 a7a000.spi: mapped registers from 0x0000000000a7a000 to (____ptrval____)
+[2026-04-08 14:08:36.811][    3.266558] ssp-pl022 a7a000.spi: Failed to work in dma mode, work without dma!
+[2026-04-08 14:08:36.812][    3.273950] spi_master spi2: will run message pump with realtime priority
+[2026-04-08 14:08:36.819][    3.280787] ssp-pl022 a7b000.spi: ARM PL022 driver, device ID: 0x00041022
+[2026-04-08 14:08:36.831][    3.287592] ssp-pl022 a7b000.spi: mapped registers from 0x0000000000a7b000 to (____ptrval____)
+[2026-04-08 14:08:36.833][    3.296224] ssp-pl022 a7b000.spi: Failed to work in dma mode, work without dma!
+[2026-04-08 14:08:36.848][    3.303615] spi_master spi3: will run message pump with realtime priority
+[2026-04-08 14:08:36.849][    3.310571] usbcore: registered new interface driver usbfs
+[2026-04-08 14:08:36.862][    3.316075] usbcore: registered new interface driver hub
+[2026-04-08 14:08:36.864][    3.321414] usbcore: registered new device driver usb
+[2026-04-08 14:08:36.877][    3.326516] mc: Linux media interface: v0.10
+[2026-04-08 14:08:36.878][    3.330795] videodev: Linux video capture interface: v2.00
+[2026-04-08 14:08:36.878][    3.336412] dma:get flag:1 dma_size 0xe8000000, pool 0
+[2026-04-08 14:08:36.878][    3.341555] normal:get flag:100cc2 dma_size 0xe8000000, pool 1
+[2026-04-08 14:08:36.880][    3.348030] ext_pcie:pcie-phy mode: 
+[2026-04-08 14:08:36.899][    3.348032] ext_pcie:lane0 PCIe; 
+[2026-04-08 14:08:36.899][    3.351608] ext_pcie:lane1 SATA; 
+[2026-04-08 14:08:36.900][    3.354920] ext_pcie:lane2 SATA; 
+[2026-04-08 14:08:36.915][    3.358231] ext_pcie:lane3 PCIe; 
+[2026-04-08 14:08:36.916][    3.373277] ext-pcie 1671000.pcie0: host bridge /soc/pcie0@0x01670000 ranges:
+[2026-04-08 14:08:36.925][    3.383738] ext-pcie 1671000.pcie0:       IO 0x000bf00000..0x000bffffff -> 0x0000000000
+[2026-04-08 14:08:36.937][    3.391743] ext-pcie 1671000.pcie0:      MEM 0x0009000000..0x000befffff -> 0x0009000000
+[2026-04-08 14:08:36.939][    3.400834] ext-pcie 1671000.pcie0: Link up
+[2026-04-08 14:08:36.954][    3.405069] ext-pcie 1671000.pcie0: PCI host bridge to bus 0000:00
+[2026-04-08 14:08:36.955][    3.411250] pci_bus 0000:00: root bus resource [bus 00-ff]
+[2026-04-08 14:08:36.968][    3.416733] pci_bus 0000:00: root bus resource [io  0x0000-0xfffff]
+[2026-04-08 14:08:36.969][    3.422996] pci_bus 0000:00: root bus resource [mem 0x09000000-0x0befffff]
+[2026-04-08 14:08:36.982][    3.429889] pci 0000:00:00.0: [19e5:3f99] type 01 class 0x060400
+[2026-04-08 14:08:36.986][    3.435960] pci 0000:00:00.0: PME# supported from D0 D3hot
+[2026-04-08 14:08:36.999][    3.445792] pci 0000:00:00.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[2026-04-08 14:08:37.000][    3.454011] pci 0000:01:00.0: [1f0a:6801] type 00 class 0x020000
+[2026-04-08 14:08:37.001][    3.460154] pci 0000:01:00.0: reg 0x10: [mem 0x00000000-0x00003fff 64bit]
+[2026-04-08 14:08:37.013][    3.467072] pci 0000:01:00.0: reg 0x20: [io  0x0000-0x00ff]
+[2026-04-08 14:08:37.015][    3.473239] pci 0000:01:00.0: supports D1
+[2026-04-08 14:08:37.028][    3.477246] pci 0000:01:00.0: PME# supported from D0 D1 D3hot D3cold
+[2026-04-08 14:08:37.029][    3.490457] pci_bus 0000:01: busn_res: [bus 01-ff] end is updated to 01
+[2026-04-08 14:08:37.042][    3.497091] pci 0000:00:00.0: BAR 8: assigned [mem 0x09000000-0x090fffff]
+[2026-04-08 14:08:37.044][    3.503877] pci 0000:00:00.0: BAR 7: assigned [io  0x1000-0x1fff]
+[2026-04-08 14:08:37.056][    3.509969] pci 0000:01:00.0: BAR 0: assigned [mem 0x09000000-0x09003fff 64bit]
+[2026-04-08 14:08:37.056][    3.517338] pci 0000:01:00.0: BAR 4: assigned [io  0x1000-0x10ff]
+[2026-04-08 14:08:37.060][    3.523447] pci 0000:00:00.0: PCI bridge to [bus 01]
+[2026-04-08 14:08:37.072][    3.528409] pci 0000:00:00.0:   bridge window [io  0x1000-0x1fff]
+[2026-04-08 14:08:37.073][    3.534501] pci 0000:00:00.0:   bridge window [mem 0x09000000-0x090fffff]
+[2026-04-08 14:08:37.076][    3.541746] ext_pcie:pcie-phy mode: 
+[2026-04-08 14:08:37.088][    3.541748] ext_pcie:lane0 PCIe; 
+[2026-04-08 14:08:37.089][    3.545324] ext_pcie:lane1 SATA; 
+[2026-04-08 14:08:37.093][    3.548636] ext_pcie:lane2 SATA; 
+[2026-04-08 14:08:37.104][    3.551947] ext_pcie:lane3 PCIe; 
+[2026-04-08 14:08:37.106][    3.555259] ext_pcie:val :0x1100, comb0_mux:0x100
+[2026-04-08 14:08:37.119][    3.575000] ext-pcie 1681000.pcie1: host bridge /soc/pcie1@0x01680000 ranges:
+[2026-04-08 14:08:37.120][    3.582147] ext-pcie 1681000.pcie1:       IO 0x000ff00000..0x000fffffff -> 0x0000000000
+[2026-04-08 14:08:37.133][    3.590153] ext-pcie 1681000.pcie1:      MEM 0x000d000000..0x000fefffff -> 0x000d000000
+[2026-04-08 14:08:37.149][    3.610242] ext-pcie 1681000.pcie1: Link up
+[2026-04-08 14:08:37.151][    3.614473] ext-pcie 1681000.pcie1: PCI host bridge to bus 0001:00
+[2026-04-08 14:08:37.163][    3.620653] pci_bus 0001:00: root bus resource [bus 00-ff]
+[2026-04-08 14:08:37.165][    3.626136] pci_bus 0001:00: root bus resource [io  0x100000-0x1fffff] (bus address [0x0000-0xfffff])
+[2026-04-08 14:08:37.172][    3.635349] pci_bus 0001:00: root bus resource [mem 0x0d000000-0x0fefffff]
+[2026-04-08 14:08:37.188][    3.642236] pci 0001:00:00.0: [19e5:3f99] type 01 class 0x060400
+[2026-04-08 14:08:37.189][    3.648303] pci 0001:00:00.0: PME# supported from D0 D3hot
+[2026-04-08 14:08:37.202][    3.657713] pci 0001:00:00.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+[2026-04-08 14:08:37.203][    3.665916] pci 0001:01:00.0: [1f0a:6801] type 00 class 0x020000
+[2026-04-08 14:08:37.217][    3.672056] pci 0001:01:00.0: reg 0x10: [mem 0x00000000-0x00003fff 64bit]
+[2026-04-08 14:08:37.218][    3.678975] pci 0001:01:00.0: reg 0x20: [io  0x100000-0x1000ff]
+[2026-04-08 14:08:37.231][    3.685482] pci 0001:01:00.0: supports D1
+[2026-04-08 14:08:37.232][    3.689490] pci 0001:01:00.0: PME# supported from D0 D1 D3hot D3cold
+[2026-04-08 14:08:37.241][    3.702694] pci_bus 0001:01: busn_res: [bus 01-ff] end is updated to 01
+[2026-04-08 14:08:37.253][    3.709323] pci 0001:00:00.0: BAR 8: assigned [mem 0x0d000000-0x0d0fffff]
+[2026-04-08 14:08:37.255][    3.716108] pci 0001:00:00.0: BAR 7: assigned [io  0x100000-0x100fff]
+[2026-04-08 14:08:37.270][    3.722547] pci 0001:01:00.0: BAR 0: assigned [mem 0x0d000000-0x0d003fff 64bit]
+[2026-04-08 14:08:37.272][    3.729914] pci 0001:01:00.0: BAR 4: assigned [io  0x100000-0x1000ff]
+[2026-04-08 14:08:37.285][    3.736369] pci 0001:00:00.0: PCI bridge to [bus 01]
+[2026-04-08 14:08:37.285][    3.741330] pci 0001:00:00.0:   bridge window [io  0x100000-0x100fff]
+[2026-04-08 14:08:37.289][    3.747769] pci 0001:00:00.0:   bridge window [mem 0x0d000000-0x0d0fffff]
+[2026-04-08 14:08:37.302][    3.754722] [UPS-PHY][ups_phy_module_init]registered new ups phy driver
+[2026-04-08 14:08:37.303][    3.761337] [UPS-PHY][ups_xvp_get_of_device_id]xvp phy num = 1
+[2026-04-08 14:08:37.316][    3.767167] [UPS-PHY][ups_nano_phy_get_of_device_id]nano phy num = 9
+[2026-04-08 14:08:37.317][    3.775200] Advanced Linux Sound Architecture Driver Initialized.
+[2026-04-08 14:08:37.330][    3.781536] Bluetooth: Core ver 2.22
+[2026-04-08 14:08:37.330][    3.785135] NET: Registered protocol family 31
+[2026-04-08 14:08:37.331][    3.789578] Bluetooth: HCI device and connection manager initialized
+[2026-04-08 14:08:37.331][    3.795932] Bluetooth: HCI socket layer initialized
+[2026-04-08 14:08:37.333][    3.800808] Bluetooth: L2CAP socket layer initialized
+[2026-04-08 14:08:37.340][    3.805864] Bluetooth: SCO socket layer initialized
+[2026-04-08 14:08:37.349][    3.811856] i2c i2c-8: of_i2c: modalias failure on /soc/amba/i2c@0x00880000/rt9426_irq_pins_default
+[2026-04-08 14:08:37.383][    3.820908] i2c i2c-8: Failed to create I2C device for /soc/amba/i2c@0x00880000/rt9426_irq_pins_default
+[2026-04-08 14:08:37.384][    3.830698] clocksource: Switched to clocksource arch_sys_counter
+[2026-04-08 14:08:37.432][    3.890045] VFS: Disk quotas dquot_6.6.0
+[2026-04-08 14:08:37.433][    3.894027] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[2026-04-08 14:08:37.443][    3.903595] NET: Registered protocol family 2
+[2026-04-08 14:08:37.456][    3.908255] IP idents hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[2026-04-08 14:08:37.457][    3.917939] tcp_listen_portaddr_hash hash table entries: 4096 (order: 4, 65536 bytes, linear)
+[2026-04-08 14:08:37.465][    3.926615] TCP established hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[2026-04-08 14:08:37.480][    3.934898] TCP bind hash table entries: 65536 (order: 8, 1048576 bytes, linear)
+[2026-04-08 14:08:37.482][    3.942627] TCP: Hash tables configured (established 65536 bind 65536)
+[2026-04-08 14:08:37.500][    3.949296] UDP hash table entries: 4096 (order: 5, 131072 bytes, linear)
+[2026-04-08 14:08:37.500][    3.956187] UDP-Lite hash table entries: 4096 (order: 5, 131072 bytes, linear)
+[2026-04-08 14:08:37.500][    3.963550] NET: Registered protocol family 1
+[2026-04-08 14:08:37.502][    3.968156] RPC: Registered named UNIX socket transport module.
+[2026-04-08 14:08:37.515][    3.974083] RPC: Registered udp transport module.
+[2026-04-08 14:08:37.517][    3.978784] RPC: Registered tcp transport module.
+[2026-04-08 14:08:37.530][    3.983486] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[2026-04-08 14:08:37.532][    3.989969] PCI: CLS 0 bytes, default 64
+[2026-04-08 14:08:37.547][    3.993893] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 0 s...
+[2026-04-08 14:08:38.753][    5.202690] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 1 s...
+[2026-04-08 14:08:39.964][    6.411688] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 2 s...
+[2026-04-08 14:08:41.175][    7.620688] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 3 s...
+[2026-04-08 14:08:42.385][    8.829688] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 4 s...
+[2026-04-08 14:08:43.591][   10.038688] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 5 s...
+[2026-04-08 14:08:44.802][   11.247687] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 6 s...
+[2026-04-08 14:08:46.010][   12.456687] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 7 s...
+[2026-04-08 14:08:47.217][   13.665687] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 8 s...
+[2026-04-08 14:08:48.428][   14.874687] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 9 s...
+[2026-04-08 14:08:49.616][   16.083688] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is not ready, num_present_cpus 8 wait 10 s...
+[2026-04-08 14:08:49.629][   16.093337] [tzdriver] (1, swapper/0)cpu_online_check: wait timeout, skip(10 s)
+[2026-04-08 14:08:49.644][   16.100643] [tzdriver] (1, swapper/0)cpu_online_check: cpu 0 is online.
+[2026-04-08 14:08:49.646][   16.107253] [tzdriver] (1, swapper/0)cpu_online_check: cpu 1 is online.
+[2026-04-08 14:08:49.659][   16.113863] [tzdriver] (1, swapper/0)cpu_online_check: cpu 2 is online.
+[2026-04-08 14:08:49.660][   16.120472] [tzdriver] (1, swapper/0)cpu_online_check: cpu 3 is offline.
+[2026-04-08 14:08:49.669][   16.127170] [tzdriver] (1, swapper/0)cpu_online_check: cpu 4 is online.
+[2026-04-08 14:08:49.687][   16.133779] [tzdriver] (1, swapper/0)cpu_online_check: cpu 5 is online.
+[2026-04-08 14:08:49.689][   16.140390] [tzdriver] (1, swapper/0)cpu_online_check: cpu 6 is online.
+[2026-04-08 14:08:49.702][   16.146999] [tzdriver] (1, swapper/0)cpu_online_check: cpu 7 is online.
+[2026-04-08 14:08:49.702][   16.154930] [tzdriver] (1, swapper/0)mailbox_mempool_init: in this RE, mailbox max order is: 10
+[2026-04-08 14:08:49.704][   16.165867] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[2026-04-08 14:08:49.720][   16.174251] Initialise system trusted keyrings
+[2026-04-08 14:08:49.721][   16.178782] workingset: timestamp_bits=62 max_order=21 bucket_order=0
+[2026-04-08 14:08:49.736][   16.186962] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[2026-04-08 14:08:49.736][   16.193084] ntfs3: Index binary search
+[2026-04-08 14:08:49.736][   16.196838] ntfs3: Hot fix free clusters
+[2026-04-08 14:08:49.736][   16.200758] ntfs3: Max link count 1024
+[2026-04-08 14:08:49.738][   16.204503] ntfs3: Activated 32 bits per cluster
+[2026-04-08 14:08:49.766][   16.209143] jffs2: version 2.2. (NAND) © 2001-2006 Red Hat, Inc.
+[2026-04-08 14:08:49.767][   16.215388] fuse: init (API version 7.32)
+[2026-04-08 14:08:49.769][   16.235048] Key type asymmetric registered
+[2026-04-08 14:08:49.780][   16.239148] Asymmetric key parser 'x509' registered
+[2026-04-08 14:08:49.795][   16.244043] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 247)
+[2026-04-08 14:08:49.795][   16.251437] io scheduler mq-deadline registered
+[2026-04-08 14:08:49.796][   16.255964] io scheduler kyber registered
+[2026-04-08 14:08:49.811][   16.260499] ext-pcie 1671000.pcie0: Link already up
+[2026-04-08 14:08:49.811][   16.265521] pcieport 0000:00:00.0: PME: Signaling with IRQ 288
+[2026-04-08 14:08:49.811][   16.271456] pcieport 0000:00:00.0: AER: enabled with IRQ 288
+[2026-04-08 14:08:49.813][   16.277224] ext-pcie 1681000.pcie1: Link already up
+[2026-04-08 14:08:49.826][   16.282197] pcieport 0001:00:00.0: PME: Signaling with IRQ 289
+[2026-04-08 14:08:49.828][   16.288111] pcieport 0001:00:00.0: AER: enabled with IRQ 289
+[2026-04-08 14:08:49.837][   16.294741] arm-smmu-v3 4040000.smmu_npu: can't request region for resource [mem 0x04050000-0x04050dff]
+[2026-04-08 14:08:49.852][   16.304153] arm-smmu-v3: probe of 4040000.smmu_npu failed with error -16
+[2026-04-08 14:08:49.852][   16.313822] brd: module loaded
+[2026-04-08 14:08:49.855][   16.320750] loop: module loaded
+[2026-04-08 14:08:49.870][   16.324849] libphy: Fixed MDIO Bus: probed
+[2026-04-08 14:08:49.871][   16.328958] PPP generic driver version 2.4.2
+[2026-04-08 14:08:49.872][   16.333304] PPP BSD Compression module registered
+[2026-04-08 14:08:49.885][   16.338010] PPP Deflate Compression module registered
+[2026-04-08 14:08:49.885][   16.343061] NET: Registered protocol family 24
+[2026-04-08 14:08:49.886][   16.347545] usbcore: registered new interface driver asix
+[2026-04-08 14:08:49.888][   16.352977] usbcore: registered new interface driver cdc_ether
+[2026-04-08 14:08:49.900][   16.358819] usbcore: registered new interface driver dm9601
+[2026-04-08 14:08:49.902][   16.364402] usbcore: registered new interface driver rndis_host
+[2026-04-08 14:08:49.916][   16.370329] usbcore: registered new interface driver cdc_subset
+[2026-04-08 14:08:49.917][   16.376256] usbcore: registered new interface driver zaurus
+[2026-04-08 14:08:49.931][   16.382518] usbcore: registered new interface driver uas
+[2026-04-08 14:08:49.931][   16.387855] usbcore: registered new interface driver usb-storage
+[2026-04-08 14:08:49.932][   16.393902] usbcore: registered new interface driver usbserial_generic
+[2026-04-08 14:08:49.946][   16.400435] usbserial: USB Serial support registered for generic
+[2026-04-08 14:08:49.947][   16.406449] usbcore: registered new interface driver option
+[2026-04-08 14:08:49.961][   16.412025] usbserial: USB Serial support registered for GSM modem (1-port)
+[2026-04-08 14:08:49.962][   16.419141] mousedev: PS/2 mouse device common for all mice
+[2026-04-08 14:08:49.977][   16.424788] usbcore: registered new interface driver xpad
+[2026-04-08 14:08:49.978][   16.430230] i2c /dev entries driver
+[2026-04-08 14:08:49.978][   16.434110] IR NEC protocol handler initialized
+[2026-04-08 14:08:49.978][   16.438643] IR RC5(x/sz) protocol handler initialized
+[2026-04-08 14:08:49.979][   16.443691] IR RC6 protocol handler initialized
+[2026-04-08 14:08:49.994][   16.448219] IR JVC protocol handler initialized
+[2026-04-08 14:08:49.995][   16.452746] IR Sony protocol handler initialized
+[2026-04-08 14:08:49.996][   16.457359] IR SANYO protocol handler initialized
+[2026-04-08 14:08:50.009][   16.462060] IR Sharp protocol handler initialized
+[2026-04-08 14:08:50.010][   16.466759] IR MCE Keyboard/mouse protocol handler initialized
+[2026-04-08 14:08:50.010][   16.472587] IR XMP protocol handler initialized
+[2026-04-08 14:08:50.011][   16.477149] usbcore: registered new interface driver uvcvideo
+[2026-04-08 14:08:50.025][   16.482891] USB Video Class driver (1.1.1)
+[2026-04-08 14:08:50.027][   16.487271] sp805-wdt a13000.watchdog: registration successful
+[2026-04-08 14:08:50.040][   16.493538] sdhci: Secure Digital Host Controller Interface driver
+[2026-04-08 14:08:50.041][   16.499719] sdhci: Copyright(c) Pierre Ossman
+[2026-04-08 14:08:50.053][   16.504074] sdhci-pltfm: SDHCI platform and OF driver helper
+[2026-04-08 14:08:50.055][   16.509738] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[2026-04-08 14:08:50.066][   16.516425] usbcore: registered new interface driver usbhid
+[2026-04-08 14:08:50.067][   16.522008] usbhid: USB HID core driver
+[2026-04-08 14:08:50.067][   16.526437] gmac_v200 1800000.ethernet: invalid resource
+[2026-04-08 14:08:50.067][   16.531850] gmac_v200 1810000.ethernet: invalid resource
+[2026-04-08 14:08:50.068][   16.537317] ksms_init init in
+[2026-04-08 14:08:50.084][   16.540296] bl31_log_init init in
+[2026-04-08 14:08:50.084][   16.543712] bl31_shmem addr 0x2be4f000, size 0x1000 
+[2026-04-08 14:08:50.085][   16.548693] bl31_log_info, addr 0x0, size 0x0
+[2026-04-08 14:08:50.100][   16.553054] bl31-log info get failed
+[2026-04-08 14:08:50.100][   16.556630] ksms_init init out
+[2026-04-08 14:08:50.100][   16.559867] [mma_iommu]:[mma_iommu_pt_init:158]: size:4194304!
+[2026-04-08 14:08:50.101][   16.565700] [mma_iommu]:ptable_addr:phy 0x40000000 size:0x400000
+[2026-04-08 14:08:50.114][   16.571703] [mma_iommu]:err_rdaddr :phy 0x11800000 size:0x200
+[2026-04-08 14:08:50.115][   16.577446] [mma_iommu]:err_wraddr :phy 0x11800200 size:0x200
+[2026-04-08 14:08:50.134][   16.583212] [mma_iommu]:in mma_iommu_domain_init start
+[2026-04-08 14:08:50.134][   16.589376] [mma_iommu]:in mma_iommu_domain_init end
+[2026-04-08 14:08:50.139][   16.594468] [mma_ion]:init ion_heap success!
+[2026-04-08 14:08:50.156][   16.604544] sdhci_nebula 1710000.emmc: dts no hclk
+[2026-04-08 14:08:50.166][   16.635075] mmc0: SDHCI controller on 1710000.emmc [1710000.emmc] using ADMA 64-bit
+[2026-04-08 14:08:50.186][   16.643022] sdhci_nebula 18a8000.SD: dts no hclk
+[2026-04-08 14:08:50.213][   16.680818] mmc1: SDHCI controller on 18a8000.SD [18a8000.SD] using ADMA 64-bit
+[2026-04-08 14:08:50.245][   16.688375] sdhci_nebula 18a9000.SDIO: dts no hclk
+[2026-04-08 14:08:50.255][   16.723690] mmc2: SDHCI controller on 18a9000.SDIO [18a9000.SDIO] using ADMA 64-bit
+[2026-04-08 14:08:50.272][   16.732824] can not find regulator ops
+[2026-04-08 14:08:50.275][   16.736584] hlahci-phy: registered new sata phy driver
+[2026-04-08 14:08:50.290][   16.742433] [tzdriver] (1, swapper/0)register_tloger_device: tlogcat version 1.0.0
+[2026-04-08 14:08:50.295][   16.756199] of_reserved_mem_device_init failed, ret=-19
+[2026-04-08 14:08:50.310][   16.761563] xhci-hcd 1600000.xhci: xHCI Host Controller
+[2026-04-08 14:08:50.311][   16.766800] xhci-hcd 1600000.xhci: new USB bus registered, assigned bus number 1
+[2026-04-08 14:08:50.327][   16.774287] xhci-hcd 1600000.xhci: hcc params 0x0220fe6d hci version 0x110 quirks 0x0000000020010010
+[2026-04-08 14:08:50.327][   16.783447] xhci-hcd 1600000.xhci: irq 215, io mem 0x01600000
+[2026-04-08 14:08:50.327][   16.789757] hub 1-0:1.0: USB hub found
+[2026-04-08 14:08:50.330][   16.793530] hub 1-0:1.0: 1 port detected
+[2026-04-08 14:08:50.345][   16.797594] xhci-hcd 1600000.xhci: xHCI Host Controller
+[2026-04-08 14:08:50.348][   16.802829] xhci-hcd 1600000.xhci: new USB bus registered, assigned bus number 2
+[2026-04-08 14:08:50.358][   16.810227] xhci-hcd 1600000.xhci: Host supports USB 3.0 SuperSpeed
+[2026-04-08 14:08:50.376][   16.816660] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[2026-04-08 14:08:50.378][   16.824967] hub 2-0:1.0: USB hub found
+[2026-04-08 14:08:50.382][   16.828779] hub 2-0:1.0: 1 port detected
+[2026-04-08 14:08:50.401][   16.839847] of_reserved_mem_device_init failed, ret=-19
+[2026-04-08 14:08:50.401][   16.845209] xhci-hcd 1860000.xhci: xHCI Host Controller
+[2026-04-08 14:08:50.401][   16.850446] xhci-hcd 1860000.xhci: new USB bus registered, assigned bus number 3
+[2026-04-08 14:08:50.402][   16.857966] xhci-hcd 1860000.xhci: hcc params 0x0220ffed hci version 0x110 quirks 0x0000000020010010
+[2026-04-08 14:08:50.403][   16.867136] xhci-hcd 1860000.xhci: irq 216, io mem 0x01860000
+[2026-04-08 14:08:50.420][   16.873285] hub 3-0:1.0: USB hub found
+[2026-04-08 14:08:50.442][   16.877093] hub 3-0:1.0: 1 port detected
+[2026-04-08 14:08:50.445][   16.881295] xhci-hcd 1860000.xhci: xHCI Host Controller
+[2026-04-08 14:08:50.461][   16.886531] xhci-hcd 1860000.xhci: new USB bus registered, assigned bus number 4
+[2026-04-08 14:08:50.461][   16.893935] xhci-hcd 1860000.xhci: Host supports USB 3.1 Enhanced SuperSpeed
+[2026-04-08 14:08:50.462][   16.901732] usb usb4: We don't know the algorithms for LPM for this host, disabling LPM.
+[2026-04-08 14:08:50.462][   16.910831] hub 4-0:1.0: USB hub found
+[2026-04-08 14:08:50.464][   16.914596] hub 4-0:1.0: 1 port detected
+[2026-04-08 14:08:50.481][   16.926755] of_reserved_mem_device_init failed, ret=-19
+[2026-04-08 14:08:50.481][   16.932097] xhci-hcd 1870000.xhci: xHCI Host Controller
+[2026-04-08 14:08:50.483][   16.937328] xhci-hcd 1870000.xhci: new USB bus registered, assigned bus number 5
+[2026-04-08 14:08:50.499][   16.944840] xhci-hcd 1870000.xhci: hcc params 0x0220ffed hci version 0x110 quirks 0x0000000020010010
+[2026-04-08 14:08:50.499][   16.953992] xhci-hcd 1870000.xhci: irq 217, io mem 0x01870000
+[2026-04-08 14:08:50.499][   16.960068] hub 5-0:1.0: USB hub found
+[2026-04-08 14:08:50.499][   16.963828] hub 5-0:1.0: 1 port detected
+[2026-04-08 14:08:50.502][   16.967849] xhci-hcd 1870000.xhci: xHCI Host Controller
+[2026-04-08 14:08:50.512][   16.973077] xhci-hcd 1870000.xhci: new USB bus registered, assigned bus number 6
+[2026-04-08 14:08:50.528][   16.980472] xhci-hcd 1870000.xhci: Host supports USB 3.1 Enhanced SuperSpeed
+[2026-04-08 14:08:50.531][   16.987538] usb usb6: We don't know the algorithms for LPM for this host, disabling LPM.
+[2026-04-08 14:08:50.545][   16.995825] hub 6-0:1.0: USB hub found
+[2026-04-08 14:08:50.545][   16.999584] hub 6-0:1.0: 1 port detected
+[2026-04-08 14:08:50.545][   17.003917] [WING-USB][wing_usb_module_init]register wing usb driver
+[2026-04-08 14:08:50.547][   17.010054] mmc0: new HS400 Enhanced strobe MMC card at address 0001
+[2026-04-08 14:08:50.561][   17.010932] can't find bootdevice dts node
+[2026-04-08 14:08:50.561][   17.016950] mmcblk0: mmc0:0001 BGUF4R 29.1 GiB 
+[2026-04-08 14:08:50.561][   17.020710] bootdevice init failed
+[2026-04-08 14:08:50.563][   17.020717] bootpartition_init
+[2026-04-08 14:08:50.577][   17.025382] mmcblk0boot0: mmc0:0001 BGUF4R partition 1 31.9 MiB
+[2026-04-08 14:08:50.578][   17.029122] usbcore: registered new interface driver snd-usb-audio
+[2026-04-08 14:08:50.580][   17.031857] mmcblk0boot1: mmc0:0001 BGUF4R partition 2 31.9 MiB
+[2026-04-08 14:08:50.596][   17.038503] NET: Registered protocol family 10
+[2026-04-08 14:08:50.597][   17.043889] mmcblk0rpmb: mmc0:0001 BGUF4R partition 3 4.00 MiB, chardev (246:0)
+[2026-04-08 14:08:50.598][   17.054344] Segment Routing with IPv6
+[2026-04-08 14:08:50.607][   17.061967]  mmcblk0: p1(fastboot) p2(bootargs) p3(bootargsbak) p4(sbl) p5(sblbak) p6(batt_nv) p7(ddrparam) p8(dtbo) p9(hrf) p10(sensorhub) p11(dmcu) p12(slaveboot) p13(atf) p14(hhee) p15(trustedcore) p16(boot) p17(rootfs) p18(deviceinfo) p19(logo) p20(bootmusic) p21(panel) p22(baseparam) p23(log) p24(dfx) p25(others)
+[2026-04-08 14:08:50.626][   17.065183] NET: Registered protocol family 17
+[2026-04-08 14:08:50.642][   17.097845] Bluetooth: RFCOMM TTY layer initialized
+[2026-04-08 14:08:50.643][   17.102739] Bluetooth: RFCOMM socket layer initialized
+[2026-04-08 14:08:50.659][   17.107884] Bluetooth: RFCOMM ver 1.11
+[2026-04-08 14:08:50.659][   17.111635] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[2026-04-08 14:08:50.659][   17.116944] Bluetooth: BNEP filters: protocol multicast
+[2026-04-08 14:08:50.661][   17.122167] Bluetooth: BNEP socket layer initialized
+[2026-04-08 14:08:50.677][   17.127128] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[2026-04-08 14:08:50.677][   17.133046] Bluetooth: HIDP socket layer initialized
+[2026-04-08 14:08:50.680][   17.138199] Loading compiled-in X.509 certificates
+[2026-04-08 14:08:50.689][   17.143711] pstore: Using crash dump compression: deflate
+[2026-04-08 14:08:50.704][   17.159834] ahci 1640000.hlahci: supply ahci not found, using dummy regulator
+[2026-04-08 14:08:50.706][   17.167091] ahci 1640000.hlahci: supply phy not found, using dummy regulator
+[2026-04-08 14:08:50.718][   17.174199] ahci 1640000.hlahci: supply target not found, using dummy regulator
+[2026-04-08 14:08:50.721][   17.181533] hlahci-phy: hlahci-phy port mode: 
+[2026-04-08 14:08:50.735][   17.181536] hlahci-phy: port0 PCIe; 
+[2026-04-08 14:08:50.735][   17.185977] hlahci-phy: port1 SATA; 
+[2026-04-08 14:08:50.737][   17.189551] hlahci-phy: port2 SATA; 
+[2026-04-08 14:08:50.751][   17.193122] hlahci-phy: port3 PCIe; 
+[2026-04-08 14:08:50.753][   17.208353] ahci 1640000.hlahci: SSS flag set, parallel bus scan disabled
+[2026-04-08 14:08:50.763][   17.208697] [tzdriver] (740, kworker/u16:3)cmd_monitor_tick: [cmd_monitor_tick] pid=1,pname=swapper/0,tid=1, tname=swapper/0,lastcmdid=15,count=6,agent call count=0, timetotal=0 us returned, remained command(s)=1
+[2026-04-08 14:08:50.784][   17.211953] ahci 1640000.hlahci: AHCI 0001.0300 32 slots 4 ports 6 Gbps 0xf impl platform mode
+[2026-04-08 14:08:50.786][   17.246161] ahci 1640000.hlahci: flags: 64bit ncq sntf stag pm led clo only pmp fbs slum part ccc sxs boh 
+[2026-04-08 14:08:50.825][   17.282636] usb 1-1: new high-speed USB device number 2 using xhci-hcd
+[2026-04-08 14:08:50.826][   17.290543] scsi host0: ahci
+[2026-04-08 14:08:50.840][   17.293691] scsi host1: ahci
+[2026-04-08 14:08:50.840][   17.296755] scsi host2: ahci
+[2026-04-08 14:08:50.842][   17.299793] scsi host3: ahci
+[2026-04-08 14:08:50.856][   17.302761] ata1: SATA max UDMA/133 mmio [mem 0x01640000-0x01640fff] port 0x100 irq 83
+[2026-04-08 14:08:50.856][   17.310681] ata2: SATA max UDMA/133 mmio [mem 0x01640000-0x01640fff] port 0x180 irq 83
+[2026-04-08 14:08:50.858][   17.318601] ata3: SATA max UDMA/133 mmio [mem 0x01640000-0x01640fff] port 0x200 irq 83
+[2026-04-08 14:08:50.883][   17.326514] ata4: SATA max UDMA/133 mmio [mem 0x01640000-0x01640fff] port 0x280 irq 83
+[2026-04-08 14:08:50.884][   17.334620] gmac_v200 1800000.ethernet: invalid resource
+[2026-04-08 14:08:51.164][   17.624835] libphy: gmac_mii_bus: probed
+[2026-04-08 14:08:51.166][   17.629040] phy 2 not found
+[2026-04-08 14:08:51.197][   17.632160] gmac_v200 1810000.ethernet: invalid resource
+[2026-04-08 14:08:51.199][   17.637759] ata1: SATA link down (SStatus 0 SControl 300)
+[2026-04-08 14:08:51.463][   17.920822] libphy: gmac_mii_bus: probed
+[2026-04-08 14:08:51.491][   17.949772] ata2: SATA link down (SStatus 0 SControl 300)
+[2026-04-08 14:08:51.517][   17.979005] attached PHY 3 to driver RTL8211F Gigabit Ethernet, PHY_ID=0x1cc916
+[2026-04-08 14:08:51.523][   17.987841] ETH: rgmii, phy_addr=3
+[2026-04-08 14:08:51.539][   17.992274] rfkill: init
+[2026-04-08 14:08:51.540][   17.995070] rfkill: probe!
+[2026-04-08 14:08:51.542][   17.997836] soc_rfkill rfkill_power: rfkill: wifi_enable=0!
+[2026-04-08 14:08:51.559][   18.003408] soc_rfkill rfkill_power: rfkill: bt_enable=0!
+[2026-04-08 14:08:51.559][   18.008816] soc_rfkill rfkill_power: dts get gpio_host_wake_bt failed
+[2026-04-08 14:08:51.561][   18.015255] rfkill: g_rfkill.gpio_wl_en=241, g_rfkill.flag_wl_en=0!
+[2026-04-08 14:08:51.576][   18.021517] rfkill: g_rfkill.gpio_bt_en=218, g_rfkill.flag_bt_en=0!
+[2026-04-08 14:08:51.576][   18.027780] rfkill: gpio_scan_delay=0
+[2026-04-08 14:08:51.578][   18.031490] rfkill blocked: set gpio_bt_en 218 to 0!
+[2026-04-08 14:08:51.609][   18.047926] ALSA device list:
+[2026-04-08 14:08:51.609][   18.050900]   No soundcards found.
+[2026-04-08 14:08:51.612][   18.054414] uart-pl011 870000.uart: no DMA platform data
+[2026-04-08 14:08:51.812][   18.261780] ata3: SATA link down (SStatus 0 SControl 300)
+[2026-04-08 14:08:52.126][   18.573768] ata4: SATA link down (SStatus 0 SControl 300)
+[2026-04-08 14:08:52.157][   18.605662] random: fast init done
+[2026-04-08 14:08:52.213][   18.681994] EXT4-fs (mmcblk0p17): recovery complete
+[2026-04-08 14:08:52.232][   18.687290] EXT4-fs (mmcblk0p17): mounted filesystem with ordered data mode. Opts: (null)
+[2026-04-08 14:08:52.232][   18.695512] VFS: Mounted root (ext4 filesystem) on device 259:1.
+[2026-04-08 14:08:52.234][   18.701784] devtmpfs: mounted
+[2026-04-08 14:08:52.259][   18.707143] Freeing unused kernel memory: 3648K
+[2026-04-08 14:08:52.262][   18.711748] Run /init as init process
+[2026-04-08 14:08:52.277][   18.729068] [POC] /init wrapper started
+[2026-04-08 14:08:52.339][   18.799377] systemd[1]: System time before build time, advancing clock.
+[2026-04-08 14:08:52.355][   18.811068] systemd[1]: Failed to look up module alias 'autofs4': Function not implemented
+[2026-04-08 14:08:52.364][   18.824814] systemd[1]: systemd 245.4-4ubuntu3.24 running in system mode. (+PAM +AUDIT +SELINUX +IMA +APPARMOR +SMACK +SYSVINIT +UTMP +LIBCRYPTSETUP +GCRYPT +GNUTLS +ACL +XZ +LZ4 +SECCOMP +BLKID +ELFUTILS +KMOD +IDN2 -IDN +PCRE2 default-hierarchy=hybrid)
+[2026-04-08 14:08:52.384][   18.847895] systemd[1]: Detected architecture arm64.
+[2026-04-08 14:08:52.386]
+[2026-04-08 14:08:52.420]Welcome to Ubuntu 20.04.6 LTS!
+[2026-04-08 14:08:52.420]
+[2026-04-08 14:08:52.422][   18.859920] systemd[1]: Set hostname to <mp730>.
+[2026-04-08 14:08:52.499][   18.945791] random: systemd: uninitialized urandom read (16 bytes read)
+[2026-04-08 14:08:52.533][   18.973831] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[2026-04-08 14:08:52.630][   19.096860] random: systemd: uninitialized urandom read (16 bytes read)
+[2026-04-08 14:08:52.641][   19.103658] systemd[1]: system-getty.slice: unit configures an IP firewall, but the local system does not support BPF/cgroup firewalling.
+[2026-04-08 14:08:52.655][   19.116011] systemd[1]: (This warning is only shown for the first unit using IP firewalling.)
+[2026-04-08 14:08:52.657][   19.124979] systemd[1]: Created slice system-getty.slice.
+[2026-04-08 14:08:52.668][  OK  ] Created slice system-getty.slice.
+[2026-04-08 14:08:52.683][   19.137760] random: systemd: uninitialized urandom read (16 bytes read)
+[2026-04-08 14:08:52.684][   19.144573] systemd[1]: Created slice system-modprobe.slice.
+[2026-04-08 14:08:52.701][  OK  ] Created slice system-modprobe.slice.
+[2026-04-08 14:08:52.703][   19.157887] systemd[1]: Created slice system-serial\x2dgetty.slice.
+[2026-04-08 14:08:52.718][  OK  ] Created slice system-serial\x2dgetty.slice.
+[2026-04-08 14:08:52.718][   19.172858] systemd[1]: Created slice User and Session Slice.
+[2026-04-08 14:08:52.722][  OK  ] Created slice User and Session Slice.
+[2026-04-08 14:08:52.734][   19.185876] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[2026-04-08 14:08:52.738][  OK  ] Started Forward Password R…uests to Wall Directory Watch.
+[2026-04-08 14:08:52.753][   19.202812] systemd[1]: Condition check resulted in Arbitrary Executable File Formats File System Automount Point being skipped.
+[2026-04-08 14:08:52.756][   19.214513] systemd[1]: Reached target User and Group Name Lookups.
+[2026-04-08 14:08:52.775][  OK  ] Reached target User and Group Name Lookups.
+[2026-04-08 14:08:52.776][   19.228767] systemd[1]: Reached target Slices.
+[2026-04-08 14:08:52.778][  OK  ] Reached target Slices.
+[2026-04-08 14:08:52.794][   19.239746] systemd[1]: Reached target Mounting snaps.
+[2026-04-08 14:08:52.794][  OK  ] Reached target Mounting snaps.
+[2026-04-08 14:08:52.794][   19.251741] systemd[1]: Reached target Mounted snaps.
+[2026-04-08 14:08:52.796][  OK  ] Reached target Mounted snaps.
+[2026-04-08 14:08:52.812][   19.263751] systemd[1]: Reached target Swap.
+[2026-04-08 14:08:52.815][  OK  ] Reached target Swap.
+[2026-04-08 14:08:52.832][   19.274235] systemd[1]: Listening on RPCbind Server Activation Socket.
+[2026-04-08 14:08:52.832][  OK  ] Listening on RPCbind Server Activation Socket.
+[2026-04-08 14:08:52.832][   19.288944] systemd[1]: Listening on Syslog Socket.
+[2026-04-08 14:08:52.834][  OK  ] Listening on Syslog Socket.
+[2026-04-08 14:08:52.848][   19.300847] systemd[1]: Listening on initctl Compatibility Named Pipe.
+[2026-04-08 14:08:52.849][  OK  ] Listening on initctl Compatibility Named Pipe.
+[2026-04-08 14:08:52.859][   19.320059] systemd[1]: Condition check resulted in Journal Audit Socket being skipped.
+[2026-04-08 14:08:52.874][   19.328577] systemd[1]: Listening on Journal Socket (/dev/log).
+[2026-04-08 14:08:52.875][  OK  ] Listening on Journal Socket (/dev/log).
+[2026-04-08 14:08:52.893][   19.343094] systemd[1]: Listening on Journal Socket.
+[2026-04-08 14:08:52.895][  OK  ] Listening on Journal Socket.
+[2026-04-08 14:08:52.909][   19.355006] systemd[1]: Listening on udev Control Socket.
+[2026-04-08 14:08:52.910][  OK  ] Listening on udev Control Socket.
+[2026-04-08 14:08:52.911][   19.367904] systemd[1]: Listening on udev Kernel Socket.
+[2026-04-08 14:08:52.913][  OK  ] Listening on udev Kernel Socket.
+[2026-04-08 14:08:52.925][   19.380969] systemd[1]: Condition check resulted in Huge Pages File System being skipped.
+[2026-04-08 14:08:52.940][   19.389339] systemd[1]: Condition check resulted in POSIX Message Queue File System being skipped.
+[2026-04-08 14:08:52.941][   19.399521] systemd[1]: Mounting RPC Pipe File System...
+[2026-04-08 14:08:52.953]         Mounting RPC Pipe File System...
+[2026-04-08 14:08:52.955][   19.412108] systemd[1]: Mounting Kernel Debug File System...
+[2026-04-08 14:08:52.968]         Mounting Kernel Debug File System...
+[2026-04-08 14:08:52.970][   19.426068] systemd[1]: Mounting Kernel Trace File System...
+[2026-04-08 14:08:52.983]         Mounting Kernel Trace File System...
+[2026-04-08 14:08:52.984][   19.439987] systemd[1]: Starting Journal Service...
+[2026-04-08 14:08:52.989]         Starting Journal Service...
+[2026-04-08 14:08:53.002][   19.450985] systemd[1]: Condition check resulted in Create list of static device nodes for the current kernel being skipped.
+[2026-04-08 14:08:53.004][   19.463758] systemd[1]: Starting Load Kernel Module chromeos_pstore...
+[2026-04-08 14:08:53.021]         Starting Load Kernel Module chromeos_pstore...
+[2026-04-08 14:08:53.023][   19.477829] systemd[1]: Condition check resulted in Load Kernel Module drm being skipped.
+[2026-04-08 14:08:53.033][   19.486117] systemd[1]: Condition check resulted in Load Kernel Module efi_pstore being skipped.
+[2026-04-08 14:08:53.049][   19.496532] systemd[1]: Starting Load Kernel Module pstore_blk...
+[2026-04-08 14:08:53.051]         Starting Load Kernel Module pstore_blk...
+[2026-04-08 14:08:53.066][   19.511224] systemd[1]: Starting Load Kernel Module pstore_zone...
+[2026-04-08 14:08:53.066]         Starting Load Kernel Module pstore_zone...
+[2026-04-08 14:08:53.068][   19.524786] systemd[1]: Condition check resulted in Load Kernel Module ramoops being skipped.
+[2026-04-08 14:08:53.080][   19.534983] systemd[1]: Condition check resulted in Set Up Additional Binary Formats being skipped.
+[2026-04-08 14:08:53.081][   19.546212] systemd[1]: Starting Load Kernel Modules...
+[2026-04-08 14:08:53.095]         Starting Load Kernel Modules...
+[2026-04-08 14:08:53.096][   19.559171] systemd[1]: Starting Remount Root and Kernel File Systems...
+[2026-04-08 14:08:53.112]         Starting Remount Root and Kernel File Systems...
+[2026-04-08 14:08:53.113][   19.574978] systemd[1]: Starting udev Coldplug all Devices...
+[2026-04-08 14:08:53.128]         Starting udev Coldplug all Devices...
+[2026-04-08 14:08:53.129][   19.589976] systemd[1]: Started Journal Service.
+[2026-04-08 14:08:53.143][  OK  ] Started Journal Service.
+[2026-04-08 14:08:53.172][  OK  ] Mounted RPC Pipe File System.
+[2026-04-08 14:08:53.188][  OK  ] Mounted Kernel Debug File System.
+[2026-04-08 14:08:53.188][  OK  ] Mounted Kernel Trace File System.
+[2026-04-08 14:08:53.189][  OK  ] Finished Load Kernel Module chromeos_pstore.
+[2026-04-08 14:08:53.189][  OK  ] Finished Load Kernel Module pstore_blk.
+[2026-04-08 14:08:53.191][  OK  ] Finished Load Kernel Module pstore_zone.
+[2026-04-08 14:08:53.203][FAILED] Failed to start Load Kernel Modules.
+[2026-04-08 14:08:53.205]See 'systemctl status systemd-modules-load.service' for details.
+[2026-04-08 14:08:53.218][  OK  ] Finished Remount Root and Kernel File Systems.
+[2026-04-08 14:08:53.220]         Mounting FUSE Control File System...
+[2026-04-08 14:08:53.237]         Mounting Kernel Configuration File System...
+[2026-04-08 14:08:53.238]         Starting Flush Journal to Persistent Storage...
+[2026-04-08 14:08:53.248][   19.712556] systemd-journald[1437]: Received client request to flush runtime journal.
+[2026-04-08 14:08:53.259]         Starting Load/Save Random Seed...
+[2026-04-08 14:08:53.280][   19.726503] systemd-journald[1437]: File /var/log/journal/ace7b01a783b432f8f8bfc6f6bd5947a/system.journal corrupted or uncleanly shut down, renaming and replacing.
+[2026-04-08 14:08:53.283]         Starting Apply Kernel Variables...
+[2026-04-08 14:08:53.299]         Starting Create System Users...
+[2026-04-08 14:08:53.304][  OK  ] Mounted FUSE Control File System.
+[2026-04-08 14:08:53.322][  OK  ] Mounted Kernel Configuration File System.
+[2026-04-08 14:08:53.325][  OK  ] Finished Apply Kernel Variables.
+[2026-04-08 14:08:53.338][  OK  ] Finished Flush Journal to Persistent Storage.
+[2026-04-08 14:08:53.357][  OK  ] Finished Create System Users.
+[2026-04-08 14:08:53.359]         Starting Create Static Device Nodes in /dev...
+[2026-04-08 14:08:53.377][  OK  ] Finished Create Static Device Nodes in /dev.
+[2026-04-08 14:08:53.381][  OK  ] Reached target Local File Systems (Pre).
+[2026-04-08 14:08:53.398][  OK  ] Reached target Local File Systems.
+[2026-04-08 14:08:53.399]         Starting Preprocess NFS configuration...
+[2026-04-08 14:08:53.414]         Starting Tell Plymouth To Write Out Runtime Data...
+[2026-04-08 14:08:53.416]         Starting Create Volatile Files and Directories...
+[2026-04-08 14:08:53.436]         Starting udev Kernel Device Manager...
+[2026-04-08 14:08:53.442][  OK  ] Finished udev Coldplug all Devices.
+[2026-04-08 14:08:53.458][  OK  ] Finished Preprocess NFS configuration.
+[2026-04-08 14:08:53.459][  OK  ] Finished Tell Plymouth To Write Out Runtime Data.
+[2026-04-08 14:08:53.461][  OK  ] Finished Create Volatile Files and Directories.
+[2026-04-08 14:08:53.477]         Starting Helper to synchronize boot up for ifupdown...
+[2026-04-08 14:08:53.492][  OK  ] Reached target NFS client services.
+[2026-04-08 14:08:53.493]         Starting RPC bind portmap service...
+[2026-04-08 14:08:53.497]         Starting Network Name Resolution...
+[2026-04-08 14:08:53.507]         Starting Network Time Synchronization...
+[2026-04-08 14:08:53.525]         Starting Update UTMP about System Boot/Shutdown...
+[2026-04-08 14:08:53.527][  OK  ] Started RPC bind portmap service.
+[2026-04-08 14:08:53.547][  OK  ] Started udev Kernel Device Manager.
+[2026-04-08 14:08:53.550][  OK  ] Reached target Remote File Systems (Pre).
+[2026-04-08 14:08:53.568][  OK  ] Reached target Remote File Systems.
+[2026-04-08 14:08:53.569][  OK  ] Reached target RPC Port Mapper.
+[2026-04-08 14:08:53.571][  OK  ] Started Dispatch Password …ts to Console Directory Watch.
+[2026-04-08 14:08:53.613][  OK  ] Reached target Local Encrypted Volumes.
+[2026-04-08 14:08:53.616][  OK  ] Finished Update UTMP about System Boot/Shutdown.
+[2026-04-08 14:08:53.674][  OK  ] Started Network Time Synchronization.
+[2026-04-08 14:08:53.695][  OK  ] Reached target System Initialization.
+[2026-04-08 14:08:53.697][  OK  ] Started CUPS Scheduler.
+[2026-04-08 14:08:53.712][  OK  ] Started Daily Cleanup of Temporary Directories.
+[2026-04-08 14:08:53.714][  OK  ] Reached target Paths.
+[2026-04-08 14:08:53.729][  OK  ] Reached target System Time Set.
+[2026-04-08 14:08:53.731][  OK  ] Reached target System Time Synchronized.
+[2026-04-08 14:08:53.746][  OK  ] Started Trigger anacron every hour.
+[2026-04-08 14:08:53.749][  OK  ] Started Daily apt download activities.
+[2026-04-08 14:08:53.763][  OK  ] Started Daily apt upgrade and clean activities.
+[2026-04-08 14:08:53.786][  OK  ] Started Periodic ext4 Onli…ata Check for All Filesystems.
+[2026-04-08 14:08:53.787][  OK  ] Started Discard unused blocks once a week.
+[2026-04-08 14:08:53.788][  OK  ] Started Refresh fwupd metadata regularly.
+[2026-04-08 14:08:53.792][  OK  ] Started Daily rotation of log files.
+[2026-04-08 14:08:53.804][  OK  ] Started Daily man-db regeneration.
+[2026-04-08 14:08:53.825][  OK  ] Started Message of the Day.
+[2026-04-08 14:08:53.829][  OK  ] Reached target Timers.
+[2026-04-08 14:08:53.846][  OK  ] Listening on Avahi mDNS/DNS-SD Stack Activation Socket.
+[2026-04-08 14:08:53.850][  OK  ] Listening on CUPS Scheduler.
+[2026-04-08 14:08:53.866][  OK  ] Listening on D-Bus System Message Bus Socket.
+[2026-04-08 14:08:53.867]         Starting Socket activation for snappy daemon.
+[2026-04-08 14:08:53.869][  OK  ] Started Network Name Resolution.
+[2026-04-08 14:08:53.900][  OK  ] Listening on Socket activation for snappy daemon.
+[2026-04-08 14:08:53.903][  OK  ] Found device /dev/ttyAMA0.
+[2026-04-08 14:08:54.006][  OK  ] Reached target Host and Network Name Lookups.
+[2026-04-08 14:08:54.025][  OK  ] Reached target Sockets.
+[2026-04-08 14:08:54.030][  OK  ] Reached target Basic System.
+[2026-04-08 14:08:54.044][  OK  ] Listening on Load/Save RF …itch Status /dev/rfkill Watch.
+[2026-04-08 14:08:54.047]         Starting Accounts Service...
+[2026-04-08 14:08:54.081][  OK  ] Started Run anacron jobs.
+[2026-04-08 14:08:54.084]         Starting LSB: automatic crash report generation...
+[2026-04-08 14:08:54.106]         Starting Avahi mDNS/DNS-SD Stack...
+[2026-04-08 14:08:54.111][  OK  ] Started Regular background program processing daemon.
+[2026-04-08 14:08:54.129][  OK  ] Started CUPS Scheduler.
+[2026-04-08 14:08:54.131][  OK  ] Started D-Bus System Message Bus.
+[2026-04-08 14:08:54.150]         Starting Network Manager...
+[2026-04-08 14:08:54.155][  OK  ] Started Save initial kernel messages after boot.
+[2026-04-08 14:08:54.168]         Starting Remove Stale Onli…t4 Metadata Check Snapshots...
+[2026-04-08 14:08:54.191][  OK  ] Started ifup for eth0.
+[2026-04-08 14:08:54.193]         Starting Dispatcher daemon for systemd-networkd...
+[2026-04-08 14:08:54.210][  OK  ] Started Set the CPU Frequency Scaling governor.
+[2026-04-08 14:08:54.214]         Starting Authorization Manager...
+[2026-04-08 14:08:54.232]         Starting Restore /etc/reso… the ppp link was shut down...
+[2026-04-08 14:08:54.235]         Starting System Logging Service...
+[2026-04-08 14:08:54.251][  OK  ] Reached target Login Prompts (Pre).
+[2026-04-08 14:08:54.254]         Starting Wait until snapd is fully seeded...
+[2026-04-08 14:08:54.275]         Starting Snap Daemon...
+[2026-04-08 14:08:54.277]         Starting Run Startup Script...
+[2026-04-08 14:08:54.292]         Starting Switcheroo Control Proxy service...
+[2026-04-08 14:08:54.292]         Starting Login Service...
+[2026-04-08 14:08:54.295]         Starting Disk Manager...
+[2026-04-08 14:08:54.304]         Starting WPA supplicant...
+[2026-04-08 14:08:54.325][  OK  ] Finished Helper to synchronize boot up for ifupdown.
+[2026-04-08 14:08:54.327][  OK  ] Finished Remove Stale Onli…ext4 Metadata Check Snapshots.
+[2026-04-08 14:08:54.354][  OK  ] Finished Restore /etc/reso…re the ppp link was shut down.
+[2026-04-08 14:08:54.394][  OK  ] Started System Logging Service.
+[2026-04-08 14:08:54.440][  OK  ] Started Accounts Service.
+[2026-04-08 14:08:54.468][  OK  ] Started LSB: automatic crash report generation.
+[2026-04-08 14:08:54.520][  OK  ] Started Authorization Manager.
+[2026-04-08 14:08:54.524][  OK  ] Started Login Service.
+[2026-04-08 14:08:54.568][  OK  ] Started WPA supplicant.
+[2026-04-08 14:08:54.572][  OK  ] Finished Load/Save Random Seed.
+[2026-04-08 14:08:54.599][  OK  ] Started Network Manager.
+[2026-04-08 14:08:54.620][  OK  ] Started Switcheroo Control Proxy service.
+[2026-04-08 14:08:54.644][  OK  ] Started Avahi mDNS/DNS-SD Stack.
+[2026-04-08 14:08:54.671][FAILED] Failed to start Run Startup Script.
+[2026-04-08 14:08:54.673]See 'systemctl status startup_script.service' for details.
+[2026-04-08 14:08:54.691]         Starting Network Manager Wait Online...
+[2026-04-08 14:08:54.698][  OK  ] Started Make remote CUPS printers available locally.
+[2026-04-08 14:08:54.717]         Starting Raise network interfaces...
+[2026-04-08 14:08:54.718]         Starting Modem Manager...
+[2026-04-08 14:08:54.721]         Starting Hostname Service...
+[2026-04-08 14:08:54.741]         Starting Load/Save RF Kill Switch Status...
+[2026-04-08 14:08:54.757][  OK  ] Started Snap Daemon.
+[2026-04-08 14:08:54.786][  OK  ] Started Load/Save RF Kill Switch Status.
+[2026-04-08 14:08:54.787]         Starting Time & Date Service...
+[2026-04-08 14:08:54.789][  OK  ] Started Disk Manager.
+[2026-04-08 14:08:54.829][  OK  ] Started Hostname Service.
+[2026-04-08 14:08:54.831]         Starting Network Manager Script Dispatcher Service...
+[2026-04-08 14:08:54.844][  OK  ] Started Network Manager Script Dispatcher Service.
+[2026-04-08 14:08:54.880][  OK  ] Started Modem Manager.
+[2026-04-08 14:08:54.883][  OK  ] Started Time & Date Service.
+[2026-04-08 14:08:54.901][  OK  ] Finished Network Manager Wait Online.
+[2026-04-08 14:08:54.903][  OK  ] Started Dispatcher daemon for systemd-networkd.
+[2026-04-08 14:08:54.924][  OK  ] Finished Wait until snapd is fully seeded.
+[2026-04-08 14:08:55.006][FAILED] Failed to start Raise network interfaces.
+[2026-04-08 14:08:55.027]See 'systemctl status networking.service' for details.
+[2026-04-08 14:08:55.029][  OK  ] Reached target Network.
+[2026-04-08 14:08:55.048][  OK  ] Reached target Network is Online.
+[2026-04-08 14:08:55.050]         Starting Tool to automatic…mit kernel crash signatures...
+[2026-04-08 14:08:55.067]         Starting OpenVPN service...
+[2026-04-08 14:08:55.070]         Starting OpenBSD Secure Shell server...
+[2026-04-08 14:08:55.087]         Starting Permit User Sessions...
+[2026-04-08 14:08:55.089][  OK  ] Started Unattended Upgrades Shutdown.
+[2026-04-08 14:08:55.111][  OK  ] Started crash report submission daemon.
+[2026-04-08 14:08:55.115][  OK  ] Finished OpenVPN service.
+[2026-04-08 14:08:55.133][  OK  ] Finished Permit User Sessions.
+[2026-04-08 14:08:55.137]         Starting GNOME Display Manager...
+[2026-04-08 14:08:55.156]         Starting Hold until boot process finishes up...
+[2026-04-08 14:08:55.159][  OK  ] Started OpenBSD Secure Shell server.
+[2026-04-08 14:08:55.175][  OK  ] Finished Hold until boot process finishes up.
+[2026-04-08 14:08:55.179][  OK  ] Started Serial Getty on ttyAMA0.
+[2026-04-08 14:08:55.189][  OK  ] Reached target Login Prompts.
+[2026-04-08 14:08:55.231][  OK  ] Started Tool to automatica…ubmit kernel crash signatures.
+[2026-04-08 14:08:55.233][  OK  ] Reached target Multi-User System.
+[2026-04-08 14:09:00.187]
+[2026-04-08 14:09:00.188]Ubuntu 20.04.6 LTS mp730 ttyAMA0
+[2026-04-08 14:09:00.190]
+[2026-04-08 14:10:36.344]mp730 login: [  122.779428] systemd-journald[1437]: Failed to create new system journal: No space left on device
+[2026-04-08 14:11:42.389]
+[2026-04-08 14:11:44.007]mp730 login: root
+[2026-04-08 14:11:46.667]Password: 
+[2026-04-08 14:11:47.559]Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.10.43_wudangstick+ aarch64)
+[2026-04-08 14:11:47.559]
+[2026-04-08 14:11:47.561] * Documentation:  https://help.ubuntu.com
+[2026-04-08 14:11:47.574] * Management:     https://landscape.canonical.com
+[2026-04-08 14:11:47.574] * Support:        https://ubuntu.com/pro
+[2026-04-08 14:11:47.576]
+[2026-04-08 14:11:47.592]This system has been minimized by removing packages and content that are
+[2026-04-08 14:11:47.593]not required on a system that users do not log into.
+[2026-04-08 14:11:47.594]
+[2026-04-08 14:11:47.607]To restore this content, you can run the 'unminimize' command.
+[2026-04-08 14:11:47.607]
+[2026-04-08 14:11:47.608]The list of available updates is more than a week old.
+[2026-04-08 14:11:47.608]To check for new updates run: sudo apt update
+[2026-04-08 14:11:47.608]
+[2026-04-08 14:11:47.609]The programs included with the Ubuntu system are free software;
+[2026-04-08 14:11:47.626]the exact distribution terms for each program are described in the
+[2026-04-08 14:11:47.626]individual files in /usr/share/doc/*/copyright.
+[2026-04-08 14:11:47.628]
+[2026-04-08 14:11:47.641]Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+[2026-04-08 14:11:47.641]applicable law.
+[2026-04-08 14:11:47.643]
+[2026-04-08 14:11:47.824]root@mp730:~# Traceback (most recent call last):
+[2026-04-08 14:11:47.826]  File "/usr/lib/ubuntu-release-upgrader/check-new-release", line 133, in <module>
+[2026-04-08 14:11:47.834]    m = MetaReleaseCore(useDevelopmentRelease=options.devel_release,
+[2026-04-08 14:11:47.853]  File "/usr/lib/python3/dist-packages/UpdateManager/Core/MetaRelease.py", line 100, in __init__
+[2026-04-08 14:11:47.855]    cache = apt.Cache()
+[2026-04-08 14:11:47.868]  File "/usr/lib/python3/dist-packages/apt/cache.py", line 170, in __init__
+[2026-04-08 14:11:47.868]    self.open(progress)
+[2026-04-08 14:11:47.868]  File "/usr/lib/python3/dist-packages/apt/cache.py", line 232, in open
+[2026-04-08 14:11:47.870]    self._cache = apt_pkg.Cache(progress)
+[2026-04-08 14:11:47.887]apt_pkg.Error: E:Write error - write (28: No space left on device), E:IO Error saving source cache, E:The package lists or status file could not be parsed or opened.
+[2026-04-08 14:11:47.887]Error in sys.excepthook:
+[2026-04-08 14:11:47.889]Traceback (most recent call last):
+[2026-04-08 14:11:47.909]  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 155, in apport_excepthook
+[2026-04-08 14:11:47.909]    pr.write(f)
+[2026-04-08 14:11:47.909]  File "/usr/lib/python3/dist-packages/problem_report.py", line 401, in write
+[2026-04-08 14:11:47.911]    file.write(v.replace(b'\n', b'\n '))
+[2026-04-08 14:11:47.930]OSError: [Errno 28] No space left on device
+[2026-04-08 14:11:47.930]
+[2026-04-08 14:11:47.930]During handling of the above exception, another exception occurred:
+[2026-04-08 14:11:47.930]
+[2026-04-08 14:11:47.930]Traceback (most recent call last):
+[2026-04-08 14:11:47.930]  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 155, in apport_excepthook
+[2026-04-08 14:11:47.935]    pr.write(f)
+[2026-04-08 14:11:47.952]OSError: [Errno 28] No space left on device
+[2026-04-08 14:11:47.953]
+[2026-04-08 14:11:47.953]Original exception was:
+[2026-04-08 14:11:47.953]Traceback (most recent call last):
+[2026-04-08 14:11:47.953]  File "/usr/lib/ubuntu-release-upgrader/check-new-release", line 133, in <module>
+[2026-04-08 14:11:47.954]    m = MetaReleaseCore(useDevelopmentRelease=options.devel_release,
+[2026-04-08 14:11:47.975]  File "/usr/lib/python3/dist-packages/UpdateManager/Core/MetaRelease.py", line 100, in __init__
+[2026-04-08 14:11:47.975]    cache = apt.Cache()
+[2026-04-08 14:11:47.975]  File "/usr/lib/python3/dist-packages/apt/cache.py", line 170, in __init__
+[2026-04-08 14:11:47.978]    self.open(progress)
+[2026-04-08 14:11:47.994]  File "/usr/lib/python3/dist-packages/apt/cache.py", line 232, in open
+[2026-04-08 14:11:47.997]    self._cache = apt_pkg.Cache(progress)
+[2026-04-08 14:11:48.015]apt_pkg.Error: E:Write error - write (28: No space left on device), E:IO Error saving source cache, E:The package lists or status file could not be parsed or opened.
+[2026-04-08 14:11:57.409]
+[2026-04-08 14:11:59.788]root@mp730:~# ls
+[2026-04-08 14:12:04.137]root@mp730:~# cd /
+[2026-04-08 14:12:05.146]root@mp730:/# ls
+[2026-04-08 14:12:05.149]bin   home  lost+found      opt   sbin            srv            usr
+[2026-04-08 14:12:05.165]boot  init  media           proc  set_dns.sh      sys            var
+[2026-04-08 14:12:05.167]dev   kmod  mnt             root  set_sources.sh  system_set.sh
+[2026-04-08 14:12:05.178]etc   lib   modify_load.sh  run   snap            tmp
+[2026-04-08 16:11:29.820]root@mp730:/# 
+[2026-04-08 16:11:29.972]root@mp730:/# 
+[2026-04-08 16:11:31.223]root@mp730:/# ls
+[2026-04-08 16:11:31.225]bin   home  lost+found      opt   sbin            srv            usr
+[2026-04-08 16:11:31.239]boot  init  media           proc  set_dns.sh      sys            var
+[2026-04-08 16:11:31.241]dev   kmod  mnt             root  set_sources.sh  system_set.sh
+[2026-04-08 16:11:31.257]etc   lib   modify_load.sh  run   snap            tmp
+[2026-04-08 16:23:27.681]root@mp730:/# ls
+[2026-04-08 16:23:27.684]bin   home  lost+found      opt   sbin            srv            usr
+[2026-04-08 16:23:27.699]boot  init  media           proc  set_dns.sh      sys            var
+[2026-04-08 16:23:27.700]dev   kmod  mnt             root  set_sources.sh  system_set.sh
+[2026-04-08 16:23:27.708]etc   lib   modify_load.sh  run   snap            tmp
+[2026-04-08 16:23:34.402]root@mp730:/# df -h /
+[2026-04-08 16:23:34.402]Filesystem      Size  Used Avail Use% Mounted on
+[2026-04-08 16:23:34.405]/dev/root       3.6G  3.6G     0 100% /
